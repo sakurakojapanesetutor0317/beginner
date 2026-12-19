@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 2 · Things I like · Sakura Japanese</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Quicksand:wght@500;600;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/sakura-course-v4.css">
+<style>
+/* Match Lesson 1-1 / 1-2 navigation and practice styling. */
+#chapterNav .sk-navgroup{background:var(--rose-d);color:white;letter-spacing:.02em;text-transform:none;white-space:normal}
+#chapterNav button.g-hw:not(.on) .n{background:#fbe3ee;color:var(--rose-d)}
+.sk-set{--st:var(--rose-d);--st-bg:#fbe3ee;border-top:3px solid #e4adc4}
+.sk-set .sk-stage,.sk-set .sk-mode{display:none}
+.sk-set-head{margin-bottom:0} .sk-cuebox .sk-mini{font-size:22px;font-weight:700;color:var(--en);margin:12px 0;line-height:1.6;flex-basis:100%} .sk-cuebox{flex-wrap:wrap}.sk-set .sk-item{padding:14px 0}
+.sk-person .sk-picbox{width:88px;height:88px;overflow:visible;flex-shrink:0}
+.sk-person .sk-picbox img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
+@media(max-width:640px){.sk-person .sk-picbox{width:68px;height:68px}}
+.l2-qa{display:flex;flex-direction:column;gap:12px;align-items:flex-start;text-align:left;line-height:1.55}
+.l2-qa>div{display:block;width:100%;padding:3px 0}.l2-qa b{font-weight:800;color:#a52b68}
+.sk-set .sk-syms{display:none} /* no cryptic symbol-only directions */
+.l2-piclabel{display:block;font-size:22px;font-weight:800;color:#25343c;line-height:1.4;margin:6px 0 12px}
+.sk-cuepic:has(.l2-piclabel){display:flex;flex-direction:column;align-items:flex-start}
+
+/* Optional word hints, matching Lesson 3-2. */
+.sk-cuebox{flex-wrap:wrap}
+.local-english-cue{font:800 clamp(23px,2.4vw,31px)/1.5 'Quicksand',sans-serif;color:#075f65;margin:12px 0 6px;flex-basis:100%;width:100%}
+.local-word-hint{margin:14px 0 10px;flex-basis:100%;width:100%}
+.local-word-hint summary{display:inline-block;cursor:pointer;list-style:none;border:2px solid #e9bed0;border-radius:12px;padding:10px 17px;background:#fff4f8;color:#983d6b;font:800 18px/1.3 'Quicksand',sans-serif}
+.local-word-hint summary::-webkit-details-marker{display:none}
+.local-word-hint summary::before{content:'＋ ';font-weight:800}
+.local-word-hint[open] summary::before{content:'− '}
+.local-word-cards{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.local-word-card{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 15px;border:2px dashed #d9cbd3;border-radius:14px;background:#fff;font:700 clamp(20px,2.5vw,28px)/1.35 'Zen Maru Gothic',sans-serif;color:#342831}
+.local-word-card small{font:700 17px/1.4 'Quicksand',sans-serif;color:#65419a}
+
+/* Topic marker / contrast review */
+.wa-focus{border:2px solid #dca3be;background:#fff5f9;border-radius:18px;padding:clamp(14px,2.2vw,26px);margin:18px 0;color:#432e3b;min-width:0}.wa-focus h3{font-size:clamp(25px,3.3vw,40px);color:#a32e67;line-height:1.3;margin:0 0 12px;font-weight:800}.wa-focus p{font-size:clamp(18px,2vw,24px);line-height:1.55;margin:8px 0}.wa-switch{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin:16px 0;padding:12px;background:white;border-radius:12px;font-size:clamp(26px,3.5vw,38px);font-weight:800;color:#a32e67}.wa-switch span:first-child{color:#65565e}.wa-examples{display:grid;gap:12px;margin:15px 0}.wa-example{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;border:1px solid #ecd0df;border-radius:14px;background:white;padding:14px;min-width:0}.wa-example .sk-line{margin:0;padding:0;border:0;min-width:0}.wa-example .wa-icon{font-size:clamp(34px,5vw,56px);line-height:1.1}.wa-example .sk-j,.wa-example .sk-r{white-space:normal;overflow-wrap:anywhere}.wa-example .sk-chunks{flex-wrap:wrap;row-gap:6px}.wa-example .sk-c{min-width:0;max-width:100%}.wa-example .sk-c.p .sk-j{font-weight:800}.wa-example .sk-en{margin-top:7px}.wa-focus .sk-line{margin-top:10px}.wa-focus .sk-en{font-size:clamp(16px,1.8vw,23px)}.wa-focus .wa-note{color:#5a4652;font-size:clamp(16px,1.8vw,21px)}.wa-practice .sk-pd{min-width:0}.wa-focus .sk-chunks{flex-wrap:wrap}@media(max-width:560px){.wa-example{grid-template-columns:1fr;gap:7px}.wa-example .wa-icon{text-align:center}.wa-focus{padding:12px}.wa-switch{gap:8px}}
+.preference-table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;border-radius:16px;margin:22px 0}.preference-table th{text-align:left;padding:12px;font-size:19px;background:#fff}.preference-table td{padding:12px 16px;border-bottom:2px solid #ffffff90;vertical-align:middle}.preference-table .face{font-size:44px;text-align:center;width:76px}.preference-table .meaning{font-size:25px;font-weight:800;line-height:1.35;color:#403844}.preference-table .jp{font-size:29px;color:#753da6;white-space:normal;background:linear-gradient(transparent 60%,#ffffffa6 60%,#ffffffa6 91%,transparent 91%);padding:0 3px;border-radius:3px}.preference-table .romaji{font-size:20px;white-space:normal}.preference-table .love{background:#f8b5d2}.preference-table .very-like{background:#f5c4e5}.preference-table .like{background:#ead3f3}.preference-table .neutral{background:#f4f0eb}.preference-table .mild-no{background:#e4dcf3}.preference-table .no{background:#d4d0ed}.preference-table .dislike{background:#c7c9e7}.preference-table .hate{background:#b9c2e0}.preference-table .neutral .jp{color:#403844}.scale-caption{font-size:18px;font-weight:700;color:#216f73}.preference-table .chunk{margin:0}.preference-note{font-size:18px}@media(max-width:700px){.preference-table td{padding:10px 6px}.preference-table .face{font-size:30px;width:42px}.preference-table .meaning{font-size:19px}.preference-table .jp{font-size:23px}.preference-table .romaji{font-size:17px}}
+/* Adapt original scale to shared course typography. */
+.preference-table .sk-j{font-size:clamp(20px,3vw,29px);color:#753da6;white-space:normal}.preference-table .sk-r{font-size:clamp(15px,2vw,20px);white-space:normal}.preference-table .neutral .sk-j{color:#403844}.preference-table td:last-child{width:55%}
+.l2-task{padding:20px;border:1px solid #ead6df;border-radius:16px;margin:16px 0}.l2-task-cue{display:flex;align-items:center;justify-content:center;gap:30px;font-size:36px;flex-wrap:wrap}.l2-face{font-size:52px}.l2-task-words,.l2-pager-nav{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin:16px 0}.l2-task-words>span{padding:10px;background:#fff4f8;border-radius:10px}.l2-answer{margin:16px 0}.l2-answer summary{cursor:pointer;color:#983d6b;font-weight:800;padding:10px}.l2-reply{margin-top:14px}.l2-pager [hidden]{display:none!important}
+
+/* Keep the mixed-preference prompt, cue and revealed answer on one central axis. */
+.l2-mixed-preferences .l2-task{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.l2-mixed-preferences .l2-task-cue{width:100%;justify-content:center;align-items:center;margin:0}
+.l2-mixed-preferences .l2-task-cue>div:first-child{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.l2-mixed-preferences .l2-task .sk-en{display:block;width:100%;min-width:0;text-align:center;margin:0;padding:8px 0 0}
+.l2-mixed-preferences .l2-task .l2-answer,.l2-mixed-preferences .l2-task .sk-line{width:100%;margin:0;text-align:center}
+.l2-mixed-preferences .l2-task .sk-exrow{display:flex;justify-content:center;flex-wrap:wrap}
+.l2-mixed-preferences .l2-task .sk-chunks{justify-content:center}
+.l2-mixed-preferences .l2-task .l2-answer summary{display:inline-block;list-style:none;border:1px solid #e9bed0;border-radius:10px;background:#fff4f8;padding:10px 20px}
+.l2-mixed-preferences .l2-task .l2-answer summary::-webkit-details-marker{display:none}
+.l2-category-question .l2-answer summary{display:inline-block;border:1px solid #e9bed0;border-radius:10px;background:#fff4f8;padding:10px 20px;list-style:none}
+.l2-category-question .l2-answer summary::-webkit-details-marker{display:none}
+</style>
+</head>
+<body class="sk-shell">
+<script src="assets/sakura-course-v4.js"></script>
+<script>
+/* Lesson 2 · Things I like — 〜が すきです · how much · と · も · の · なにが すきですか */
+// Reuse the exact portrait assets from Lesson 1 for every named character.
+const W=(id,o={})=>{
+  const p=SK.PEOPLE[id];
+  if(!p)return SK.who(id,{...o,flag:false,job:false});
+  const img=`assets/people/${id}.png`;
+  return SK.person({img,emoji:p.emoji||'🧑',name:o.noName?'':p.name+(o.san===false?'':'さん'),ro:o.noName?'':p.ro+(o.san===false?'':'-san'),flag:'',job:'',jobj:'',age:o.age?p.age:''},o.extra||'');
+};
+const E=e=>`<span class="sk-bigemo">${e}</span>`;
+const LV={4:'😍',3:'🙂',2:'😐',1:'😖'};
+const lv=n=>`<span class="sk-bigemo" title="">${LV[n]}</span>`;
+const food=[['すし=sushi','sushi','🍣'],['ラーメン=rāmen','ramen','🍜'],['カレー=karē','curry','🍛'],['ピザ=piza','pizza','🍕'],['パスタ=pasuta','pasta','🍝'],['パン=pan','bread','🍞'],['にく=niku','meat','🥩'],['さかな=sakana','fish','🐟'],['やさい=yasai','vegetables','🥦'],['くだもの=kudamono','fruit','🍎'],['ケーキ=kēki','cake','🍰'],['チョコレート=chokorēto','chocolate','🍫']];
+const drink=[['みず=mizu','water','💧'],['おちゃ=ocha','(green) tea','🍵'],['コーヒー=kōhī','coffee','☕'],['ぎゅうにゅう=gyūnyū','milk','🥛'],['ジュース=jūsu','juice','🧃'],['ビール=bīru','beer','🍺'],['ワイン=wain','wine','🍷']];
+const animal=[['いぬ=inu','dog','🐶','dog'],['ねこ=neko','cat','🐱','cat'],['うさぎ=usagi','rabbit','🐰'],['とり=tori','bird','🐦'],['パンダ=panda','panda','🐼']];
+const interest=[['えいが=eiga','movies','🎬'],['アニメ=anime','anime','📺'],['まんが=manga','manga','📚'],['おんがく=ongaku','music','🎵'],['ゲーム=gēmu','games','🎮'],['サッカー=sakkā','soccer','⚽'],['テニス=tenisu','tennis','🎾'],['やきゅう=yakyū','baseball','⚾']];
+const scale=`<div class="sk-tablewrap"><table class="preference-table"><thead><tr><th aria-label="Feeling"></th><th>Meaning</th><th>Japanese · polite form</th></tr></thead><tbody>${[
+['😍','love','だいすきです。=daisuki_desu','love'],['🥰','like very much','とても=totemo すきです。=suki_desu','very-like'],['😊','like','すきです。=suki_desu','like'],['😐','so-so','ふつうです。=futsū_desu','neutral'],['😕','not really like','あまり=amari すきじゃないです。=suki_ja_nai_desu','mild-no'],['🙁','not like','すきじゃないです。=suki_ja_nai_desu','no'],['😣','dislike','きらいです。=kirai_desu','dislike'],['😭','hate','だいきらいです。=daikirai_desu','hate']
+].map(([face,meaning,jp,color])=>`<tr class="${color}"><td class="face" aria-label="${meaning}">${face}</td><td class="meaning">${meaning}</td><td>${SK.jp(jp)}</td></tr>`).join('')}</tbody></table></div>`;
+
+// The faces here encode degree of preference, not a person's identity.
+const l2VisualFor=SK.visualFor || (()=>null);
+SK.visualFor=e=>['😍','🥰','😊','🙂','😐','😕','🙁','😣','😖','😭'].includes(e)?null:l2VisualFor(e);
+const degreeRows=[
+ ['ねこ=neko','🐱','😍','だいすきです。=daisuki_desu','I love cats.'],
+ ['すし=sushi','🍣','🥰','とても=totemo すきです。=suki_desu','I like sushi very much.'],
+ ['ラーメン=rāmen','🍜','😊','すきです。=suki_desu','I like ramen.'],
+ ['コーヒー=kōhī','☕','😕','あまり=amari すきじゃないです。=suki_ja_nai_desu','I don’t really like coffee.'],
+ ['トマト=tomato','🍅','😣','きらいです。=kirai_desu','I dislike tomatoes.'],
+ ['ピザ=piza','🍕','😐','ふつうです。=futsū_desu','It’s so-so.'],
+ ['ぎゅうにゅう=gyūnyū','🥛','🙁','すきじゃないです。=suki_ja_nai_desu','I don’t like milk.'],
+ ['やさい=yasai','🥦','😭','だいきらいです。=daikirai_desu','I hate vegetables.'],
+ ['おんがく=ongaku','🎵','🥰','とても=totemo すきです。=suki_desu','I like music very much.'],
+ ['いぬ=inu','🐶','😍','だいすきです。=daisuki_desu','I love dogs.'],
+ ['テニス=tenisu','🎾','😕','あまり=amari すきじゃないです。=suki_ja_nai_desu','I don’t really like tennis.'],
+ ['さかな=sakana','🐟','😣','きらいです。=kirai_desu','I dislike fish.']
+];
+function l2Pager(id,rows,render){return `<div class="l2-pager" data-l2-pager="${id}">${rows.map((r,i)=>`<div data-l2-row ${i?'hidden':''}>${render(r,i)}</div>`).join('')}<div class="l2-pager-nav"><button class="sk-btn ghost" data-l2-step="-1" disabled>← Previous prompt</button><span data-l2-count>1 / ${rows.length}</span><button class="sk-btn" data-l2-step="1">Next prompt →</button></div></div>`;}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-l2-step]');if(!b)return;const p=b.closest('[data-l2-pager]'),rs=[...p.querySelectorAll('[data-l2-row]')],i=rs.findIndex(r=>!r.hidden),n=Math.max(0,Math.min(rs.length-1,i+Number(b.dataset.l2Step)));rs.forEach((r,k)=>{r.hidden=k!==n;r.querySelectorAll('details').forEach(d=>d.open=false)});p.querySelector('[data-l2-count]').textContent=`${n+1} / ${rs.length}`;p.querySelector('[data-l2-step="-1"]').disabled=n===0;p.querySelector('[data-l2-step="1"]').disabled=n===rs.length-1;});
+const l2Answer=(jp,en)=>`<details class="l2-answer"><summary>Show answer</summary>${SK.ex(jp,en)}</details>`;
+function degreePractice(rows,mixed=false){return SK.panel('Sentence pattern','',SK.ex('Thing が=ga/p Preference','Say a complete sentence. For so-so, answer ふつうです by itself.')+scale+l2Pager('degree',rows,([word,icon,face,phrase,en])=>`<div class="l2-task"><div class="l2-task-cue"><div>${SK.jp(word)} ${icon}</div><div class="l2-face">${face}</div></div><div class="sk-en">${en}</div>${face==='😐'?SK.ex(word+' が=ga/p すきですか。=suki_desu_ka','Do you like it?'):''}${l2Answer(face==='😐'?phrase:word+' が=ga/p '+phrase,en)}</div>`),mixed?'l2-mixed-preferences':'');}
+const categories=[['のみもの=nomimono','🥤','drinks','コーヒー=kōhī','おちゃ=ocha','ジュース=jūsu'],['えいが=eiga','🎬','movies','アニメえいが=anime_eiga','アクションえいが=akushon_eiga','コメディえいが=komedi_eiga'],['どうぶつ=dōbutsu','🐾','animals','ねこ=neko','いぬ=inu','うさぎ=usagi'],['スポーツ=supōtsu','⚽','sports','サッカー=sakkā','テニス=tenisu','やきゅう=yakyū'],['おんがく=ongaku','🎵','music','ポップス=poppusu','ロック=rokku','ジャズ=jazu'],['アニメ=anime','📺','anime','ポケモン=Pokemon','ドラえもん=Doraemon','ワンピース=Wan_Pīsu']];
+const l2ChoiceEn={'コーヒー':'coffee','おちゃ':'tea','ジュース':'juice','アニメえいが':'animated movies','アクションえいが':'action movies','コメディえいが':'comedies','ねこ':'cats','いぬ':'dogs','うさぎ':'rabbits','サッカー':'soccer','テニス':'tennis','やきゅう':'baseball','ポップス':'pop music','ロック':'rock music','ジャズ':'jazz','ポケモン':'Pokémon','ドラえもん':'Doraemon','ワンピース':'One Piece'};
+function extendConversation(){return SK.panel('Your turn · Keep the conversation going','Change only the category and ask your teacher.',SK.ex('Category は=wa/p なに=nani/q が=ga/p すきですか。=suki_desu_ka','What … do you like?')+SK.note('Ask the question yourself, listen to the answer, respond with そうですか, then answer the same question about yourself and move on to the next topic. Use と, も or a degree of preference when appropriate.')+l2Pager('categories',categories,([cat,icon,en,...ws])=>`<div class="l2-task"><div class="l2-task-cue"><div>${icon} ${SK.jp(cat)}</div></div><div class="sk-en">What ${en} do you like?</div><div class="l2-task-words">${ws.map(w=>`<span>${SK.jp(w)}<span class="sk-en" style="display:block;font-size:16px">${l2ChoiceEn[w.split('=')[0]]||''}</span></span>`).join('')}</div>${l2Answer(cat+' は=wa/p なに=nani/q が=ga/p すきですか。=suki_desu_ka','What '+en+' do you like?')}<div class="l2-reply">${SK.ex('Thing が=ga/p すきです。=suki_desu','Answer with your real preference.')}</div></div>`)+scale);}
+const P1=[
+ {stage:'2',mode:'class',title:'Put the pieces in order',items:[
+  {k:'build',en:'I like sushi.',t:'すし=sushi が=ga/p すき=suki です=desu 。',x:'を=o/p'},
+  {k:'build',en:'I like cats.',t:'わたし=watashi は=wa/p ねこ=neko が=ga/p すき=suki です=desu 。'},
+  {k:'build',en:'Park loves music.',t:'パクさん=Paku-san は=wa/p おんがく=ongaku が=ga/p だいすき=daisuki です=desu 。'},
+  {k:'build',en:'I like Japanese anime.',t:'にほん=Nihon の=no/p アニメ=anime が=ga/p すき=suki です=desu 。'}]},
+ {stage:'3',mode:'class',title:'Make sentences from cues',intro:'Look at the picture and the face. 😍 = だいすき · 🙂 = すき',items:[
+  {k:'cue',pic:E('🍜')+lv(3),w:'ラーメン=rāmen すき=suki',f:'＿＿ が すき です。',a:[['ラーメン=rāmen が=ga/p すきです。=suki_desu','I like ramen.']]},
+  {k:'cue',pic:E('☕')+lv(4),w:'コーヒー=kōhī だいすき=daisuki',a:[['コーヒー=kōhī が=ga/p だいすきです。=daisuki_desu','I love coffee.']]},
+  {k:'cue',show:true,pic:E('🐶')+lv(3),en:'I like dogs.',a:[['いぬ=inu が=ga/p すきです。=suki_desu','I like dogs.']]},
+  {k:'cue',show:true,pic:E('⚽')+lv(4),en:'I love soccer.',a:[['サッカー=sakkā が=ga/p だいすきです。=daisuki_desu','I love soccer.']]},
+  {k:'cue',show:true,pic:W('sofia')+E('🍕')+lv(3),en:'Sofia likes pizza.',a:[['ソフィアさんは=Sofia-san_wa ピザ=piza が=ga/p すきです。=suki_desu','Sofia likes pizza.']]},
+  {k:'cue',show:true,pic:W('leo')+E('🍷')+lv(4),en:'Leo loves wine.',a:[['レオさんは=Reo-san_wa ワイン=wain が=ga/p だいすきです。=daisuki_desu','Leo loves wine.']]}]}
+];
+const P2=[
+ {stage:'D',mode:'class',label:'Pattern drill · negative',title:'Make negative sentences',intro:'😐 = あまり すきじゃないです · 😖 = きらいです',items:[
+  {k:'drill',show:true,m:['コーヒーが=kōhī_ga すきです。=suki_desu','I like coffee.'],pic:E('☕')+lv(2),en:'I don’t like coffee very much.',w:'あまり=amari',a:[['コーヒーが=kōhī_ga あまり=amari すきじゃないです。=suki_ja_nai_desu/k','I don’t like coffee very much.']]},
+  {k:'drill',show:true,m:['ねこが=neko_ga すきです。=suki_desu','I like cats.'],pic:E('🐱')+lv(2),en:'I don’t really like cats.',a:[['ねこが=neko_ga あまり=amari すきじゃないです。=suki_ja_nai_desu/k','I don’t really like cats.']]},
+  {k:'drill',show:true,m:['やさいが=yasai_ga すきです。=suki_desu','I like vegetables.'],pic:E('🥦')+lv(1),en:'I hate vegetables.',a:[['やさいが=yasai_ga きらいです。=kirai_desu/k','I don’t like vegetables.']]},
+  {k:'drill',show:true,m:['ビールが=bīru_ga すきです。=suki_desu','I like beer.'],pic:E('🍺')+lv(2),en:'I don’t like beer very much.',a:[['ビールが=bīru_ga あまり=amari すきじゃないです。=suki_ja_nai_desu/k','I don’t like beer very much.']]},
+  {k:'drill',show:true,m:['やきゅうが=yakyū_ga すきです。=suki_desu','I like baseball.'],pic:W('kou')+E('⚾')+lv(2),en:'Kou doesn’t really like baseball.',a:[['コウさんは=Kō-san_wa やきゅうが=yakyū_ga あまり=amari すきじゃないです。=suki_ja_nai_desu/k','Kou doesn’t really like baseball.']]},
+  {k:'drill',show:true,pic:E('🍫')+lv(4)+E('🍰')+lv(1),en:'Two sentences: one positive, one negative.',a:[['チョコレートが=chokorēto_ga だいすきです。=daisuki_desu',''],['ケーキが=kēki_ga きらいです。=kirai_desu/k','I love chocolate. I hate cake.']]}]}
+];
+const P3=[
+ {stage:'3',mode:'class',title:'と and も from cues',intro:'Two pictures together → <b>と</b>. One more thing in a new sentence → <b>も</b>.',items:[
+  {k:'cue',show:true,pic:E('🍣')+'＋'+E('🍜')+lv(3),w:'と=to/p',en:'I like sushi and ramen.',a:[['すし=sushi と=to/p ラーメンが=rāmen_ga すきです。=suki_desu','I like sushi and ramen.']]},
+  {k:'cue',show:true,pic:E('🐶')+'＋'+E('🐰')+lv(4),en:'I love dogs and rabbits.',a:[['いぬ=inu と=to/p うさぎが=usagi_ga だいすきです。=daisuki_desu','I love dogs and rabbits.']]},
+  {k:'cue',show:true,pic:`${E('🍵')}${lv(3)} → ${E('☕')}${lv(3)}`,w:'も=mo/p',en:'I like tea. I like coffee too.',a:[['おちゃが=ocha_ga すきです。=suki_desu',''],['コーヒー=kōhī も=mo/p すきです。=suki_desu','I like tea. I like coffee too.']]},
+  {k:'cue',show:true,pic:`${E('🎬')}${lv(3)} → ${E('📺')}${lv(3)}`,en:'I like movies. I like anime too.',a:[['えいがが=eiga_ga すきです。=suki_desu',''],['アニメ=anime も=mo/p すきです。=suki_desu','I like movies. I like anime too.']]},
+  {k:'cue',show:true,pic:W('emma')+E('🍕')+'＋'+E('🍝')+lv(4),en:'Emma loves pizza and pasta.',a:[['エマさんは=Ema-san_wa ピザ=piza と=to/p パスタが=pasuta_ga だいすきです。=daisuki_desu','Emma loves pizza and pasta.']]}]}
+];
+const P4=[
+ {stage:'2',mode:'class',title:'STEP 1 · Ask a Yes / No question',
+  intro:'First, read the example. To ask “Do you like ...?”, keep the food or animal and add か at the end. Then say the answer shown in English.',
+  model:['いぬ=inu が=ga/p すきです。=suki_desu','I like dogs.'],
+  teach:SK.panel('Look at the example','Question → Answer',
+    SK.ex('いぬ=inu が=ga/p すきです。=suki_desu','Statement: I like dogs.')+SK.ex('いぬ=inu が=ga/p すきですか。=suki_desu_ka','Q: Do you like dogs?')+
+    SK.ex('はい、=hai すきです。=suki_desu','A: Yes, I do.')+
+    SK.note('To ask a Yes / No question, add <b>か</b> after <b>すきです</b>. Say BOTH the question and the answer.')),
+  items:[
+   {k:'cue',show:true,pic:E('🍣'),show:true,w:'すし=sushi',en:'<div class="l2-qa"><div><b>Q:</b> Do you like sushi?</div><div><b>A:</b> Yes, I do.</div></div>',nowords:true,a:[['すし=sushi が=ga/p すきですか。=suki_desu_ka','Q: Do you like sushi?'],['はい、=hai すきです。=suki_desu','A: Yes, I do.']]},
+   {k:'cue',show:true,pic:E('🎾'),show:true,w:'テニス=tenisu',en:'<div class="l2-qa"><div><b>Q:</b> Do you like tennis?</div><div><b>A:</b> No, I don’t.</div></div>',nowords:true,a:[['テニス=tenisu が=ga/p すきですか。=suki_desu_ka','Q: Do you like tennis?'],['いいえ、=iie すきじゃないです。=suki_ja_nai_desu/k','A: No, I don’t.']]},
+   {k:'cue',show:true,pic:E('☕'),show:true,w:'コーヒー=kōhī',en:'<div class="l2-qa"><div><b>Q:</b> Do you like coffee?</div><div><b>A:</b> No, not really.</div></div>',nowords:true,a:[['コーヒー=kōhī が=ga/p すきですか。=suki_desu_ka','Q: Do you like coffee?'],['いいえ、=iie あまり=amari すきじゃないです。=suki_ja_nai_desu/k','A: No, not really.']]}
+  ]},
+ {stage:'3',mode:'class',title:'STEP 2 · Ask “What do you like?”',
+  intro:'Now ask about a category. Follow the complete example. Say BOTH the question and the answer in Japanese.',
+  teach:SK.panel('Look at the example','Anime → Pokémon',
+    SK.ex('アニメ=anime は=wa/p なに=nani/q が=ga/p すきですか。=suki_desu_ka','Q: What anime do you like?')+
+    SK.ex('ポケモン=Pokemon が=ga/p すきです。=suki_desu','A: I like Pokémon.')+
+    SK.note('Change the category (たべもの / のみもの / どうぶつ) and the answer. The question pattern stays the same.')),
+  items:[
+   {k:'cue',show:true,pic:E('🥤')+E('🧃'),show:true,en:'<div class="l2-qa"><div><b>Q:</b> What drinks do you like?</div><div><b>A:</b> I like juice.</div></div>',nowords:true,a:[['のみもの=nomimono は=wa/p なに=nani/q が=ga/p すきですか。=suki_desu_ka','Q: What drinks do you like?'],['ジュース=jūsu が=ga/p すきです。=suki_desu','A: I like juice.']]},
+   {k:'cue',show:true,pic:E('🐼'),show:true,w:'どうぶつ=dōbutsu パンダ=panda',en:'<div class="l2-qa"><div><b>Q:</b> What animals do you like?</div><div><b>A:</b> I love pandas.</div></div>',nowords:true,a:[['どうぶつ=dōbutsu は=wa/p なに=nani/q が=ga/p すきですか。=suki_desu_ka','Q: What animals do you like?'],['パンダ=panda が=ga/p だいすきです。=daisuki_desu','A: I love pandas.']]}
+  ]},
+ {stage:'4',mode:'class',title:'STEP 3 · Choose the question yourself',
+  intro:'Read the English carefully. Is it a Yes / No question or a “What” question? Say the full Japanese question, then the answer.',
+  items:[
+   {k:'cue',show:true,pic:E('🐶'),show:true,w:'いぬ=inu',en:'<div class="l2-qa"><div><b>Q:</b> Do you like dogs?</div><div><b>A:</b> Yes, I do.</div></div>',nowords:true,a:[['いぬ=inu が=ga/p すきですか。=suki_desu_ka','Q: Do you like dogs?'],['はい、=hai すきです。=suki_desu','A: Yes, I do.']]},
+   {k:'cue',show:true,pic:E('🍜'),show:true,w:'たべもの=tabemono ラーメン=rāmen',en:'<div class="l2-qa"><div><b>Q:</b> What food do you like?</div><div><b>A:</b> I like ramen.</div></div>',nowords:true,a:[['たべもの=tabemono は=wa/p なに=nani/q が=ga/p すきですか。=suki_desu_ka','Q: What food do you like?'],['ラーメン=rāmen が=ga/p すきです。=suki_desu','A: I like ramen.']]}
+  ]}
+];
+
+const DONNA=[
+ {stage:'1',mode:'class',title:'STEP 1 · Follow the model',
+  intro:'First, learn the category words below. Read the complete model with your teacher. Then use the optional word hints to ask and answer in Japanese.',
+  teach:SK.panel('MODEL · Anime','What kind of anime do you like?',
+    SK.ex('どんな=donna/q アニメ=anime が=ga/p すきですか。=suki_desu_ka','Q: What kind of anime do you like?')+
+    SK.ex('ポケモン=Pokemon が=ga/p すきです。=suki_desu','A: I like Pokémon.')+
+    SK.note('<b>どんな + noun + が すきですか</b> = What kind of ... do you like? Use the word hints below. You do not need to remember the category words yet.')),
+  items:[
+   {k:'cue',show:true,pic:E('🍜')+'<span class="l2-piclabel">Food</span>',w:'たべもの=tabemono ラーメン=rāmen',en:'<div class="l2-qa"><div><b>Q:</b> What kind of food do you like?</div><div><b>A:</b> I like ramen.</div></div>',nowords:true,a:[['どんな=donna/q たべもの=tabemono が=ga/p すきですか。=suki_desu_ka','Q: What kind of food do you like?'],['ラーメン=rāmen が=ga/p すきです。=suki_desu','A: I like ramen.']]},
+   {k:'cue',show:true,pic:E('☕')+'<span class="l2-piclabel">Drinks</span>',w:'のみもの=nomimono コーヒー=kōhī',en:'<div class="l2-qa"><div><b>Q:</b> What kind of drinks do you like?</div><div><b>A:</b> I like coffee.</div></div>',nowords:true,a:[['どんな=donna/q のみもの=nomimono が=ga/p すきですか。=suki_desu_ka','Q: What kind of drinks do you like?'],['コーヒー=kōhī が=ga/p すきです。=suki_desu','A: I like coffee.']]}
+  ]},
+ {stage:'2',mode:'class',title:'STEP 2 · Ask about more things',
+  intro:'Open Words for Japanese and romaji hints if needed. Follow the model and say BOTH the question and the answer.',
+  items:[
+   {k:'cue',show:true,pic:E('🎾')+'<span class="l2-piclabel">Sports</span>',w:'スポーツ=supōtsu テニス=tenisu',en:'<div class="l2-qa"><div><b>Q:</b> What kind of sports do you like?</div><div><b>A:</b> I like tennis.</div></div>',nowords:true,a:[['どんな=donna/q スポーツ=supōtsu が=ga/p すきですか。=suki_desu_ka','Q: What kind of sports do you like?'],['テニス=tenisu が=ga/p すきです。=suki_desu','A: I like tennis.']]},
+   {k:'cue',show:true,pic:E('🎵')+'<span class="l2-piclabel">Music</span>',w:'おんがく=ongaku にほん=Nihon',en:'<div class="l2-qa"><div><b>Q:</b> What kind of music do you like?</div><div><b>A:</b> I like Japanese music.</div></div>',nowords:true,a:[['どんな=donna/q おんがく=ongaku が=ga/p すきですか。=suki_desu_ka','Q: What kind of music do you like?'],['にほん=Nihon の=no/p おんがく=ongaku が=ga/p すきです。=suki_desu','A: I like Japanese music.']]},
+   {k:'cue',show:true,pic:E('🎬')+'<span class="l2-piclabel">Movies</span>',w:'えいが=eiga アニメ=anime',en:'<div class="l2-qa"><div><b>Q:</b> What kind of movies do you like?</div><div><b>A:</b> I like anime movies.</div></div>',nowords:true,a:[['どんな=donna/q えいが=eiga が=ga/p すきですか。=suki_desu_ka','Q: What kind of movies do you like?'],['アニメ=anime の=no/p えいが=eiga が=ga/p すきです。=suki_desu','A: I like anime movies.']]}
+  ]}
+];
+const P5=[
+ {stage:'4',mode:'class',title:'Make your own sentences',items:[
+  {k:'own',en:'Say two foods you like (use と).',a:[['カレーと=karē_to ピザが=piza_ga すきです。=suki_desu','I like curry and pizza.']]},
+  {k:'own',en:'Say one thing you love.',a:[['ねこが=neko_ga だいすきです。=daisuki_desu','I love cats.']]},
+  {k:'own',en:'Say one thing you don’t like very much.',a:[['ビールが=bīru_ga あまり=amari すきじゃないです。=suki_ja_nai_desu','I don’t like beer very much.']]},
+  {k:'own',en:'Say what Japanese thing you like (にほんの〜).',a:[['にほんの=Nihon_no アニメが=anime_ga すきです。=suki_desu','I like Japanese anime.']]},
+  {k:'ask',en:'Ask your teacher what food they like.',a:'たべものは=tabemono_wa なに=nani/q が=ga/p すきですか。=suki_desu_ka'},
+  {k:'ask',en:'Ask your teacher if they like one thing you like.',a:'サッカーが=sakkā_ga すきですか。=suki_desu_ka'}]}
+];
+const TALK=[
+ {stage:'T',mode:'class',title:'Interview',intro:'Answer honestly with と, も, だいすき or あまり. Then ask your teacher the same question.',items:[
+  {k:'qa',q:'たべものは=tabemono_wa なに=nani/q が=ga/p すきですか。=suki_desu_ka',en:'What food do you like?',m:[['ラーメンと=rāmen_to カレーが=karē_ga すきです。=suki_desu','I like ramen and curry.']]},
+  {k:'qa',q:'のみものは=nomimono_wa なに=nani/q が=ga/p すきですか。=suki_desu_ka',en:'What drinks do you like?',m:[['おちゃが=ocha_ga すきです。=suki_desu コーヒー=kōhī も=mo/p すきです。=suki_desu','Tea. I like coffee too.']]},
+  {k:'qa',q:'どうぶつは=dōbutsu_wa なに=nani/q が=ga/p すきですか。=suki_desu_ka',en:'What animals do you like?',m:[['ねこが=neko_ga だいすきです。=daisuki_desu','I love cats.']]},
+  {k:'qa',q:'やきゅう=yakyū が=ga/p すきですか。=suki_desu_ka',en:'Do you like baseball?',m:[['いいえ、=iie あまり=amari すきじゃないです。=suki_ja_nai_desu','No, not really.']]},
+  {k:'qa',q:'しゅみ=shumi は=wa/p なん=nan/q ですか。=desu_ka',en:'What is your hobby? (Lesson 1-2)',m:[['アニメです。=anime_desu にほんの=Nihon_no アニメが=anime_ga だいすきです。=daisuki_desu','Anime. I love Japanese anime.']]}]}
+];
+const HW=[
+ {stage:'C',title:'1 · Choose',items:[
+  {k:'mc',q:'“Minh likes cake.”',s:'ミンさんは=Min-san_wa ケーキ=kēki ［　］ すきです。=suki_desu',o:['が=ga','を=o','と=to'],a:0},
+  {k:'mc',q:'“I don’t like milk.”',o:['ぎゅうにゅうが=gyūnyū_ga すきじゃないです。=suki_ja_nai_desu','ぎゅうにゅうが=gyūnyū_ga すきですじゃないです。=suki_desu_ja_nai_desu'],a:0},
+  {k:'mc',q:'“I like bread <b>and</b> fruit.”',o:['パン=pan と=to/p くだものが=kudamono_ga すきです。=suki_desu','パン=pan も=mo/p くだものが=kudamono_ga すきです。=suki_desu'],a:0},
+  {k:'mc',q:'Ask: “What sports do you like?”',o:['スポーツは=supōtsu_wa なにが=nani_ga すきですか。=suki_desu_ka','スポーツは=supōtsu_wa なんが=nan_ga すきですか。=suki_desu_ka'],a:0,why:'なに before が.'}]},
+ {stage:'2',title:'2 · Put the pieces in order',items:[
+  {k:'build',en:'Lucas loves soccer.',t:'ルーカスさん=Rūkasu-san は=wa/p サッカー=sakkā が=ga/p だいすき=daisuki です=desu 。'},
+  {k:'build',en:'I like fish and vegetables.',t:'さかな=sakana と=to/p やさい=yasai が=ga/p すき=suki です=desu 。'},
+  {k:'build',en:'Anna likes German beer.',t:'アンナさん=Anna-san は=wa/p ドイツ=Doitsu の=no/p ビール=bīru が=ga/p すき=suki です=desu 。'},
+  {k:'build',en:'Do you like birds?',t:'とり=tori が=ga/p すき=suki です=desu か=ka/p 。'}]},
+ {stage:'3',title:'3 · Make sentences in Japanese',items:[
+  {k:'cue',show:true,pic:W('yuki'),en:'Yuki loves cats.',a:[['ゆきさんは=Yuki-san_wa ねこが=neko_ga だいすきです。=daisuki_desu','Yuki loves cats.']]},
+  {k:'cue',show:true,pic:W('kou'),en:'Kou likes sushi and ramen.',a:[['コウさんは=Kō-san_wa すしと=sushi_to ラーメンが=rāmen_ga すきです。=suki_desu','Kou likes sushi and ramen.']]},
+  {k:'cue',show:true,pic:W('min'),en:'Minh doesn’t like coffee very much.',a:[['ミンさんは=Min-san_wa コーヒーが=kōhī_ga あまり=amari すきじゃないです。=suki_ja_nai_desu','Minh doesn’t like coffee very much.']]},
+  {k:'cue',show:true,pic:W('lucas'),en:'Lucas likes games. He likes manga too.',a:[['ルーカスさんは=Rūkasu-san_wa ゲームが=gēmu_ga すきです。=suki_desu',''],['まんが=manga も=mo/p すきです。=suki_desu','Lucas likes games. He likes manga too.']]},
+  {k:'cue',show:true,pic:W('anna'),en:'Anna dislikes chocolate.',a:[['アンナさんは=Anna-san_wa チョコレートが=chokorēto_ga きらいです。=kirai_desu','Anna doesn’t like chocolate.']]}]},
+ {stage:'4',title:'4 · Write about yourself',items:[
+  {k:'own',en:'Write 3 things you like and 2 you don’t. Use と once and も once.',a:[['すしと=sushi_to ラーメンが=rāmen_ga すきです。=suki_desu',''],['ケーキ=kēki も=mo/p すきです。=suki_desu',''],['ビールが=bīru_ga あまり=amari すきじゃないです。=suki_ja_nai_desu','']]},
+  {k:'own',en:'Write about a friend or family member’s likes (2 sentences).',a:[['はは=haha は=wa/p ねこが=neko_ga だいすきです。=daisuki_desu','My mother (はは) loves cats.']]},
+  {k:'ask',en:'Write 2 questions to ask your teacher next lesson (なにが…／〜がすきですか).',a:'どうぶつは=dōbutsu_wa なにが=nani_ga すきですか。=suki_desu_ka'}]}
+];
+
+
+/* Local cue and drill renderers; shared assets are not changed. */
+const localWords=it=>{
+ const words=new Map();
+ const add=(token,explicit=false)=>{
+  let [jp,ro]=token.split('=');if(!ro)return;
+  jp=jp.replace(/[。、？]/g,'');ro=ro.split('/')[0];
+  for(const [j,r] of [['は','wa'],['を','o'],['が','ga'],['と','to'],['も','mo'],['の','no']]){
+   if(jp.endsWith(j)&&ro.endsWith('_'+r)){jp=jp.slice(0,-j.length);ro=ro.slice(0,-r.length-1);break;}
+  }
+  if(jp.endsWith('か')&&ro.endsWith('_ka')){jp=jp.slice(0,-1);ro=ro.slice(0,-3)}
+  if(['は','を','が','と','も','の','か','はい','いいえ','です'].includes(jp))return;
+  if(jp==='すき'||jp==='だいすき'||jp==='きらい'){jp+='です';ro+='_desu'}
+  if(jp)words.set(jp,ro);
+ };
+ // Preserve existing lexical cues and fill missing vocabulary from the model answer.
+ if(it.w)(Array.isArray(it.w)?it.w.map(t=>typeof t==='string'?t:t.j+'='+t.r.replace(/ /g,'_')):it.w.split(/\s+/)).forEach(t=>add(t,true));
+ if(Array.isArray(it.a))it.a.forEach(row=>{if(Array.isArray(row))row[0].split(/\s+/).forEach(t=>add(t))});
+ return words;
+};
+const localPrompt=it=>it.en||(Array.isArray(it.a)?it.a.map(r=>r[1]).filter(Boolean).join(' '):'');
+const localPrepare=(html,it)=>{
+ const tpl=document.createElement('template');tpl.innerHTML=html;
+ const cue=tpl.content.querySelector('.sk-cuebox');
+ const anchor=cue||tpl.content.querySelector('.sk-item')||tpl.content.firstElementChild;
+ if(!anchor)return html;
+ tpl.content.querySelectorAll('.local-word-hint,.l31-word-hint,.sk-words').forEach(el=>el.remove());
+ const prompt=localPrompt(it);
+ if(prompt){
+  const plain=s=>new DOMParser().parseFromString(s,'text/html').body.textContent.replace(/\s+/g,'').trim();
+  tpl.content.querySelectorAll('.sk-mini,.local-english-cue').forEach(el=>{if(plain(el.innerHTML)===plain(prompt)||el.classList.contains('local-english-cue'))el.remove()});
+  const en=document.createElement('div');en.className='local-english-cue';en.innerHTML=prompt;
+  if(cue)cue.append(en);else anchor.prepend(en);
+ }
+ const words=localWords(it);
+ if(words.size){
+  const details=document.createElement('details');details.className='local-word-hint';
+  const summary=document.createElement('summary');summary.textContent='Words';
+  const list=document.createElement('div');list.className='local-word-cards';
+  words.forEach((ro,jp)=>{const card=document.createElement('span');card.className='local-word-card';const j=document.createElement('span');j.textContent=jp;const r=document.createElement('small');r.textContent=ro.replace(/_/g,' ');card.append(j,r);list.append(card)});
+  details.append(summary,list);
+  if(cue)cue.append(details);else {const en=anchor.querySelector('.local-english-cue');if(en)en.after(details);else anchor.prepend(details)}
+ }
+ return tpl.innerHTML;
+};
+for(const kind of ['cue','drill']){
+ const original=SK.ITEMS[kind];
+ SK.ITEMS[kind]=(it,n)=>localPrepare(original({...it,w:undefined,nowords:true},n),it);
+}
+const localHomework=()=>{
+ const tpl=document.createElement('template');tpl.innerHTML=SK.homeworkPage('2',HW);
+ const pictures=HW.find(s=>s.title.includes('Make sentences in Japanese')).items;
+ const set=[...tpl.content.querySelectorAll('.sk-set')].find(el=>el.textContent.includes('Make sentences in Japanese'));
+ if(set){const items=[...set.querySelectorAll('.sk-item')];if(items.length===pictures.length)items.forEach((el,i)=>{
+  if(!el.querySelector('.local-word-hint')||!el.querySelector('.local-english-cue')){const t=document.createElement('template');t.innerHTML=localPrepare(el.outerHTML,pictures[i]);el.replaceWith(t.content)}
+ });}
+ return tpl.innerHTML;
+};
+
+
+function waFocus(title,desc,change,rows,note=''){
+ return `<div class="wa-focus"><h3>${title}</h3><p>${desc}</p>${change?`<div class="wa-switch"><span>${change[0]}</span><span>→</span><span>${change[1]}</span></div>`:''}<div class="wa-examples">${rows.map(([icon,j,e])=>`<div class="wa-example">${icon?`<div class="wa-icon">${icon}</div>`:''}<div>${SK.ex(j,e)}</div></div>`).join('')}</div>${note?`<p class="wa-note">${note}</p>`:''}</div>`;
+}
+function waPractice(rows){return `<div class="wa-practice">${SK.set({stage:'3',mode:'class',title:'Make the contrast',intro:'Say both Japanese sentences. Use は for the two contrasting topics. Then check.',items:rows.map(([en,a])=>({k:'cue',en,a}))})}</div>`;}
+
+// This release contains Lesson 2 only. Do not link to unpublished lessons.
+SK.COURSE=SK.COURSE.filter(c=>c.code==='2');
+SK.app({code:'2',sections:[
+ {g:'goals',gl:'Introduction',t:'Lesson goals',render:()=>SK.goalsPage('2')},
+ {g:'learn',gl:'1 · Learn',t:'Say “I like…” · が',render:()=>SK.teachPage('Say “I like…” · が','Thing you like + が + すきです',
+   SK.panel('Particle · が','<b>が (ga) is a particle.</b> It marks the thing you like in the pattern <b>〜が すきです</b>.',SK.ex('すし=sushi が=ga/p すきです。=suki_desu','I like sushi.'))+SK.panel('Pattern','',SK.order([['English',[['I','obj'],['like','vb'],['sushi','obj']]],['Japanese',[[SK.jp('すし=sushi'),'obj'],[SK.jp('が=ga/p'),'pt'],[SK.jp('すきです=suki_desu'),'vb']]]])+SK.note('The person (わたしは) is often left out. Add it to talk about someone else: <b>パクさんは</b> すしが すきです.'))
+   +SK.read([['ラーメン🍜=rāmen が=ga/p すきです。=suki_desu','I like ramen.'],['わたしは=watashi_wa ねこ🐱=neko が=ga/p すきです。=suki_desu','I like cats.'],['エマさんは=Ema-san_wa コーヒー☕=kōhī が=ga/p すきです。=suki_desu','Emma likes coffee.']])),guide:'Point to a food emoji and say the sentence; the learner repeats.'},
+ {g:'learn',gl:'1 · Learn',t:'How much do you like it?',render:()=>SK.teachPage('How much do you like it?','Love → like → so-so → dislike → hate',
+   SK.panel('Scale','From love to hate',SK.note('Compare the English meaning, facial expression and Japanese phrase. The examples below use the polite ending <b>desu</b>.')+SK.ex('わたし=watashi は=wa/p NOUN=NOUN が=ga/p すきです。=suki_desu','I like NOUN.')+scale+SK.note('<b>Amari + negative:</b> “not very much”. <b>Kirai / daikirai</b> are strong and direct. “Suki ja nai desu” does not automatically mean “kirai desu”.')+SK.note('<b>So-so:</b> use “futsū desu” as a short answer. Do not attach it directly after “ga”.'))
+   +SK.panel('See the words in sentences','',SK.read([['ねこ🐱=neko が=ga/p だいすきです。=daisuki_desu','I love cats.'],['すし🍣=sushi が=ga/p とても=totemo すきです。=suki_desu','I like sushi very much.'],['コーヒー☕=kōhī が=ga/p あまり=amari すきじゃないです。=suki_ja_nai_desu','I don’t really like coffee.'],['トマト🍅=tomato が=ga/p きらいです。=kirai_desu','I dislike tomatoes.']]))
+   +SK.panel('Choose a picture. Show how you feel.','',SK.note('Pick five words from the picture vocabulary. Use a different expression from the table for each one. Your teacher asks; you give your real answer.')+SK.set({stage:'2',mode:'class',title:'Check the meaning',items:[{k:'mc',q:'Which answer means “I don’t like it very much”?',o:['とても=totemo すきです。=suki_desu','あまり=amari すきじゃないです。=suki_ja_nai_desu','だいきらいです。=daikirai_desu'],a:1,why:'Amari + suki ja nai desu means “I don’t like it very much”.'}]}))),guide:'Compare the eight expressions and practice with the vocabulary.'},
+ {g:'learn',gl:'1 · Learn',t:'Food & drinks',render:()=>SK.teachPage('Food & drinks','たべもの・のみもの',SK.panel('Food','たべもの',SK.vcards(food,''))+SK.panel('Drinks','のみもの',SK.vcards(drink,'')))},
+ {g:'learn',gl:'1 · Learn',t:'Animals & interests',render:()=>SK.teachPage('Animals & interests','どうぶつ・しゅみ',SK.panel('Animals','どうぶつ',SK.vcards(animal,''))+SK.panel('Entertainment & sports','',SK.vcards(interest,'')))},
+ {g:"learn",t:"Contrast · は with likes",render:()=>SK.teachPage("Contrast · は with likes","As for A ... / As for B ...",waFocus("は (wa) = CONTRAST","Remember は = topic marker (as for ...). Use は to highlight a difference between two topics. With すきです or すきじゃないです, が can change to は when you contrast things.",["が (ga)", "は (wa)"],[["🍅", "トマト=tomato は=wa/p すきじゃないです。=suki_janai_desu", "As for tomatoes, I don’t like them."], ["🥑", "アボカド=abokado は=wa/p すきです。=suki_desu", "As for avocados, I like them."]],"You can also say トマトが すきじゃないです when simply stating what you dislike. は highlights the contrast; it is not required just because a sentence is negative.")+waPractice([["I like coffee, but I don’t like tea.", [["コーヒー=kōhī は=wa/p すきです。=suki_desu", "I like coffee."], ["おちゃ=ocha は=wa/p すきじゃないです。=suki_janai_desu", "I don’t like tea."]]], ["I don’t like dogs, but I like cats.", [["いぬ=inu は=wa/p すきじゃないです。=suki_janai_desu", "I don’t like dogs."], ["ねこ=neko は=wa/p すきです。=suki_desu", "I like cats."]]]]),"Learn & practice"),guide:"Ask the learner to explain the topic and say both sentences before revealing the model."},
+ {g:'learn',gl:'1 · Learn',t:'と and も',render:()=>SK.teachPage('と and も','Join two things · add one more',
+   SK.note('<b>と (to) and も (mo) are particles.</b> と connects nouns (“and”). も means “also / too” and replaces が or は when adding the same kind of information.')+`<div class="sk-two">${SK.panel('Join two nouns','と = AND',SK.ex('すし=sushi と=to/p ラーメン=rāmen が=ga/p すきです。=suki_desu','I like sushi and ramen.'))}${SK.panel('Add in a new sentence','も = ALSO',SK.ex('すしが=sushi_ga すきです。=suki_desu','I like sushi.')+SK.ex('ラーメン=rāmen も=mo/p すきです。=suki_desu','I like ramen too.'))}</div>`
+   +SK.warn(`も <b>replaces</b> が: ${SK.jp('ラーメンも=rāmen_mo')} ✔ · ${SK.jp('ラーメンがも=rāmen_ga_mo')} ✘`)
+   +SK.read([['いぬ=inu と=to/p ねこが=neko_ga すきです。=suki_desu','I like dogs and cats.'],['うさぎ=usagi も=mo/p すきです。=suki_desu','I like rabbits too.']])),guide:'Ask for two favourite foods, then one more.'},
+ {g:'learn',gl:'1 · Learn',t:'の · Japanese food',render:()=>SK.teachPage('の · Japanese food','Country + の + thing',SK.note('<b>の (no) is a particle.</b> It connects two nouns. The first noun describes the second, such as にほん の たべもの (Japanese food).')+SK.order([['English',[['Japanese','obj'],['food','obj']]],['Japanese',[[SK.jp('にほん=Nihon'),'obj'],[SK.jp('の=no/p'),'pt'],[SK.jp('たべもの=tabemono'),'obj']]]])
+   +SK.read([['にほん=Nihon の=no/p たべものが=tabemono_ga すきです。=suki_desu','I like Japanese food.'],['フランス=Furansu の=no/p ワインが=wain_ga すきです。=suki_desu','I like French wine.'],['かんこく=Kankoku の=no/p おんがくが=ongaku_ga すきです。=suki_desu','I like Korean music.']]))},
+ {g:'learn',gl:'1 · Learn',t:'Question 1 · Do you like…?',render:()=>SK.teachPage('Question 1 · Do you like…?','First, make a yes/no question.',
+   SK.panel('STEP 1 · Add か','Do you like cats?',
+     SK.ex('ねこ=neko が=ga/p すきです。=suki_desu','I like cats.')+
+     SK.ex('ねこ=neko が=ga/p すきです=suki_desu か。=ka/pk','Do you like cats?')+
+     SK.note('Add <b>か</b> at the end to ask a question. The rest of the sentence stays the same.'))+
+   SK.panel('STEP 2 · Answer','Yes / No',
+     SK.ex('はい、=hai すきです。=suki_desu','Yes, I do.')+
+     SK.ex('いいえ、=iie あまり=amari すきじゃないです。=suki_ja_nai_desu/k','No, not really.'))+
+   SK.panel('Try it together','Ask your teacher.',
+     SK.ex('いぬ=inu が=ga/p すきですか。=suki_desu_ka','Do you like dogs?')+
+     SK.ex('コーヒー=kōhī が=ga/p すきですか。=suki_desu_ka','Do you like coffee?')))},
+ {g:'learn',gl:'1 · Learn',t:'Question 2 · What do you like?',render:()=>SK.teachPage('Question 2 · What do you like?','Now learn one new question: なにが すきですか。',
+   SK.panel('STEP 1 · なにが','What do you like?',
+     SK.ex('なに=nani/q が=ga/p すきですか。=suki_desu_ka','What do you like?')+
+     SK.note('<b>なに</b> means “what.” Use <b>なにが すきですか</b> to ask what someone likes.'))+
+   SK.panel('STEP 2 · Ask about food','たべもの = food',
+     SK.ex('たべもの=tabemono は=wa/p なに=nani/q が=ga/p すきですか。=suki_desu_ka','What food do you like?')+
+     SK.ex('すし=sushi が=ga/p すきです。=suki_desu','I like sushi.')+
+     SK.note('Start with a category, such as <b>たべもの</b> (food). Then ask <b>なにが すきですか</b>.'))+
+   SK.panel('STEP 3 · Try another category','How do you say this in Japanese?',
+     '<div class="l2-category-question"><div class="local-english-cue">What drinks do you like?</div><details class="local-word-hint" open><summary>Words</summary><div class="local-word-cards"><span class="local-word-card">のみもの<small>nomimono · drinks</small></span></div></details><details class="l2-answer"><summary>Answer</summary>'+SK.ex('のみもの=nomimono は=wa/p なに=nani/q が=ga/p すきですか。=suki_desu_ka','What drinks do you like?')+'</details></div>'))},
+ {g:'learn',gl:'1 · Learn',t:'Question 3 · What kind of…?',render:()=>SK.teachPage('Question 3 · What kind of…?','Use どんな to ask what kind of something a person likes.',
+   SK.panel('MODEL · Anime','First, read this conversation.',
+     SK.ex('どんな=donna/q アニメ=anime が=ga/p すきですか。=suki_desu_ka','Q: What kind of anime do you like?')+
+     SK.ex('ポケモン=Pokemon が=ga/p すきです。=suki_desu','A: I like Pokémon.')+
+     SK.note('<b>どんな</b> = what kind of. Pattern: <b>どんな + noun + が すきですか</b>.'))+
+   SK.panel('Words you need · Look here during practice','You do not need to memorize these words yet.',
+     SK.table(['Japanese','Romaji','English'],[
+       ['たべもの','tabemono','food'],['のみもの','nomimono','drinks'],['スポーツ','supōtsu','sports'],['おんがく','ongaku','music'],['えいが','eiga','movies'],['アニメ','anime','anime']]))+
+   SK.panel('Change the category','The rest of the question stays the same.',
+     SK.ex('どんな=donna/q たべもの=tabemono が=ga/p すきですか。=suki_desu_ka','What kind of food do you like?')+
+     SK.ex('どんな=donna/q のみもの=nomimono が=ga/p すきですか。=suki_desu_ka','What kind of drinks do you like?')))},
+ {g:'learn',gl:'1 · Learn',t:'Compare · Two question types',render:()=>SK.teachPage('Compare · Two question types','You can now ask two different kinds of questions.',
+   SK.panel('YES / NO QUESTION','Do you like cats?',
+     SK.ex('ねこ=neko が=ga/p すきですか。=suki_desu_ka','Do you like cats?')+
+     SK.ex('はい、=hai すきです。=suki_desu','Yes, I do.'))+
+   SK.panel('WHAT QUESTION','What food do you like?',
+     SK.ex('たべもの=tabemono は=wa/p なに=nani/q が=ga/p すきですか。=suki_desu_ka','What food do you like?')+
+     SK.ex('すし=sushi が=ga/p すきです。=suki_desu','I like sushi.')))},
+ {g:'practice',gl:'2 · Practice',t:'Practice · How much do you like it?',render:()=>SK.teachPage('Practice · How much do you like it?','Look at the picture and express the degree of preference.',degreePractice(degreeRows.slice(0,8)),'Practice')},
+ {g:'practice',gl:'2 · Practice',t:'Drill · mixed preferences',render:()=>SK.teachPage('Drill · mixed preferences','Use a different expression for each prompt.',degreePractice(degreeRows.slice(8).concat([degreeRows[7],degreeRows[5],degreeRows[6],degreeRows[2]]),true),'Practice')},
+ {g:'practice',gl:'2 · Practice',t:'Practice · と and も',render:()=>SK.practicePage('Practice · と and も','Two things · one more thing',P3,'Practice')},
+ {g:'practice',gl:'2 · Practice',t:'Drill · questions & answers',render:()=>SK.practicePage('Drill · questions & answers','Read each model first. Use the Japanese word hints and the English Q / A to make BOTH sentences in Japanese.',P4,'Practice')},
+ {g:'practice',gl:'2 · Practice',t:'Practice · どんな questions',render:()=>SK.practicePage('Practice · どんな questions','Read the model first. Use the Japanese, romaji and English hints to make the question and the answer.',DONNA,'Practice')},
+ {g:'practice',gl:'2 · Practice',t:'Make your own sentences',render:()=>SK.practicePage('Make your own sentences','Your real likes and dislikes.',P5,'Practice · STEP 4')},
+ {g:'talk',gl:'3 · Conversation',t:'Conversation · likes',render:()=>SK.teachPage('Conversation · likes','Talk about things you like.',SK.panel('Model','',SK.dialog([['T','たべものは=tabemono_wa なに=nani/q が=ga/p すきですか。=suki_desu_ka','What food do you like?'],['You','すし=sushi と=to/p ラーメンが=rāmen_ga すきです。=suki_desu','I like sushi and ramen.'],['T','そうですか。=sō_desu_ka のみもの=nomimono は=wa/p なに=nani/q が=ga/p すきですか。=suki_desu_ka','I see. What drinks do you like?'],['You','おちゃが=ocha_ga すきです。=suki_desu','I like tea.'],['T','コーヒーは？=kōhī_wa','Coffee?'],['You','あまり=amari すきじゃないです。=suki_ja_nai_desu','Not really.'],['You','えいが=eiga は=wa/p なに=nani/q が=ga/p すきですか。=suki_desu_ka','What movies do you like?'],['T','アニメえいが=anime_eiga が=ga/p だいすきです。=daisuki_desu','I love animated movies.']]))+extendConversation()+SK.set(TALK[0]),'Communication')},
+ {g:'check',gl:'4 · Finish the lesson',t:'Can-do check',render:()=>SK.candoPage('2')},
+ {g:'hw',gl:'5 · Self-study',t:'Homework',render:()=>localHomework()}
+]});
+</script>
+</body>
+</html>

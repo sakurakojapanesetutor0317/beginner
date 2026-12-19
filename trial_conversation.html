@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beginner Conversation | Sakura Japanese</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Quicksand:wght@500;600;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#33292f;--muted:#5f5560;--pink:#963a64;--purple:#5a3f8f;--border:#ead2de;--pale:#fff7fa;--white:#fff;--accent:#b5487a;--tint:#fff4f8}
+*{box-sizing:border-box}body{margin:0;background:#fff4f8;color:var(--ink);font-family:"Quicksand","Noto Sans JP","Noto Sans CJK JP",Arial,sans-serif;min-height:100vh;font-size:16px}button{font:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible{outline:3px solid #8354b7;outline-offset:3px}button:disabled{cursor:default;opacity:.4}
+header{background:#fff7fa;border-bottom:1px solid var(--border);padding:17px 28px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{color:var(--pink);font:700 26px "Baloo 2",sans-serif;letter-spacing:.01em;text-decoration:none}.brand span{color:#b5487a;font-size:24px;vertical-align:middle}.title{font-weight:750;color:var(--ink);font-size:19px;text-align:right}
+main{max-width:1100px;margin:0 auto;padding:22px 24px 36px}
+.topic-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-bottom:18px}.topic{min-width:0;background:#fff;border:1px solid var(--border);border-radius:15px;color:var(--ink);padding:13px 9px;display:flex;align-items:center;justify-content:center;gap:9px;font-weight:750;box-shadow:0 2px 8px #633b7210}.topic[aria-selected=true]{background:var(--tint);border:2px solid var(--accent);color:var(--pink);padding:12px 8px}.topic .symbol{font-size:24px}.topic small{display:block;color:var(--muted);font-size:12px;margin-top:2px;font-weight:500}
+.panel{background:#fff;border:1px solid var(--border);border-radius:25px;box-shadow:0 10px 32px #75465b10;overflow:hidden}
+.panel-header{display:flex;justify-content:space-between;align-items:center;padding:15px 25px;background:linear-gradient(90deg,var(--tint),#fff);border-bottom:1px solid var(--border);gap:12px}.section-name{color:var(--pink);font-size:18px;font-weight:800}.count{font-variant-numeric:tabular-nums;color:var(--muted);font-size:15px;white-space:nowrap}
+.question{padding:28px 28px 22px;text-align:center;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}.visual{display:flex;align-items:center;justify-content:center;width:116px;height:95px;border-radius:24px;background:var(--tint);font-family:"Noto Color Emoji","Segoe UI Emoji","Apple Color Emoji",sans-serif;font-size:55px;line-height:1.2}
+.japanese{font-family:"Zen Maru Gothic","Noto Sans JP",sans-serif;font-size:clamp(24px,3.7vw,42px);font-weight:700;line-height:1.65;overflow-wrap:break-word;margin:0;letter-spacing:.035em;word-break:normal}
+.english{font-size:22px;color:#0d5f61;line-height:1.4}.reveal-controls{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:0 20px 22px}
+.reveal{border:1px solid var(--border);background:#fff;color:var(--pink);padding:10px 17px;border-radius:12px;font-weight:700}.reveal[aria-expanded=true]{background:var(--tint);border-color:var(--accent)}
+.hints{margin:0 25px 20px;display:grid;gap:11px}.hintbox{background:#fff5f9;border:1px solid #ead2de;border-radius:15px;padding:15px 20px}.hint-label{font-size:13px;color:var(--purple);font-weight:800;margin-bottom:8px}.word-list{display:flex;gap:9px;flex-wrap:wrap}.word{border:1px solid #e6d9eb;background:white;border-radius:10px;padding:9px 12px;display:flex;gap:8px;align-items:baseline}.word strong{font-size:19px}.word span{color:#0d5f61;font-size:14px}.answer-jp{font-size:24px;line-height:1.55;font-weight:700}.answer-en{color:#0d5f61;margin-top:4px;line-height:1.45}
+[hidden]{display:none!important}
+.navigation{border-top:1px solid var(--border);padding:16px 25px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px}.navbtn{border:0;border-radius:12px;padding:12px 19px;background:var(--pink);color:#fff;font-weight:750;justify-self:end}.navbtn.prev{background:#fff;color:var(--pink);border:1px solid var(--border);justify-self:start}.dots{display:flex;gap:6px}.dot{width:30px;height:30px;border-radius:50%;border:1px solid var(--border);background:white;color:var(--muted);font-size:13px}.dot[aria-current=true]{background:var(--pink);border-color:var(--pink);color:#fff;font-weight:800}
+.footer{text-align:center;color:var(--muted);font-size:13px;margin-top:14px}
+@media(max-width:680px){header{padding:12px 15px}.brand{font-size:14px}.title{font-size:15px}main{padding:14px 12px 24px}.topic-tabs{grid-template-columns:repeat(2,1fr);gap:6px}.topic{padding:10px 5px;font-size:14px}.topic[aria-selected=true]{padding:9px 4px}.topic .symbol{font-size:21px}.panel-header{padding:12px 15px}.question{padding:21px 15px;min-height:215px}.visual{width:95px;height:80px;font-size:46px}.hints{margin:0 12px 15px}.hintbox{padding:12px}.navigation{padding:14px 12px;gap:7px}.navbtn{padding:10px;font-size:13px}.dot{width:25px;height:25px}.dots{gap:4px}.english{font-size:16px}.answer-jp{font-size:21px}}
+@media print{body{background:white}.topic-tabs,.navigation,.reveal-controls,.footer{display:none}.panel{box-shadow:none}.question{min-height:0}.hints{display:block}.hintbox{margin:8px 0}main{padding:12px}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html"><span aria-hidden="true">✿</span> Sakura Japanese</a><div class="title">Beginner Conversation</div></header>
+<main>
+<nav class="topic-tabs" role="tablist" aria-label="Conversation topics" id="topics"></nav>
+<section class="panel" id="panel" role="tabpanel" aria-labelledby="tab-0">
+<div class="panel-header"><div class="section-name" id="sectionName"></div><div class="count" id="count" aria-live="polite"></div></div>
+<div class="question"><div class="visual" id="visual" aria-hidden="true"></div><h1 class="japanese" lang="ja" id="question" aria-live="polite"></h1><div class="english" id="english" hidden></div></div>
+<div class="reveal-controls"><button type="button" class="reveal" data-target="english">English</button><button type="button" class="reveal" data-target="words">Words</button><button type="button" class="reveal" data-target="answer">Example answer</button></div>
+<div class="hints"><div id="words" class="hintbox" hidden><div class="hint-label">Vocabulary</div><div id="wordList" class="word-list"></div></div><div id="answer" class="hintbox" hidden><div class="hint-label">Example answer · Change it to make it true for you.</div><div id="answerJP" class="answer-jp" lang="ja"></div><div id="answerEN" class="answer-en"></div></div></div>
+<div class="navigation"><button type="button" id="prev" class="navbtn prev">← Previous</button><div id="dots" class="dots" aria-label="Select question"></div><button type="button" id="next" class="navbtn">Next →</button></div>
+</section>
+<div class="footer">Answer in Japanese. Ask your teacher the same question, too!</div>
+</main>
+<script>
+"use strict";
+const groups=[
+{title:"About you",sub:"じこしょうかい",icon:"💬",color:"#b5487a",tint:"#fff4f8",questions:[
+["📛","おなまえは なんですか。","What's your name?",[["なまえ","name"]],"わたしの なまえは さくらです。","My name is Sakura."],
+["🌍","どこの しゅっしんですか。","Where are you from?",[["しゅっしん","place of origin"],["イギリス","the UK"],["アメリカ","the USA"],["オーストラリア","Australia"]],"イギリスの しゅっしんです。","I'm from the UK."],
+["🏠","どこに すんでいますか。","Where do you live?",[["すんでいます","live"],["まち","town / city"],["ロンドン","London"]],"ロンドンに すんでいます。","I live in London."],
+["💼","おしごとは なんですか。","What do you do for work?",[["かいしゃいん","company employee"],["エンジニア","engineer"],["せんせい","teacher"],["がくせい","student"]],"エンジニアです。","I'm an engineer."],
+["🎮","しゅみは なんですか。","What are your hobbies?",[["しゅみ","hobby"],["ゲーム","video games"],["えいが","movies"],["りょこう","travel"]],"しゅみは ゲームです。","My hobby is playing video games."]]},
+{title:"Daily routine",sub:"まいにちの せいかつ",icon:"⏰",color:"#b5487a",tint:"#fff4f8",questions:[
+["⏰","まいにち なんじに おきますか。","What time do you get up every day?",[["まいにち","every day"],["なんじ","what time"],["おきます","get up"]],"まいにち ７じに おきます。","I get up at seven every day."],
+["🍳","あさごはんは なにを たべますか。","What do you eat for breakfast?",[["あさごはん","breakfast"],["パン","bread"],["たまご","egg"],["たべます","eat"]],"パンと たまごを たべます。","I eat bread and eggs."],
+["📚","どこで にほんごを べんきょうしますか。","Where do you study Japanese?",[["いえ","home"],["カフェ","café"],["としょかん","library"],["べんきょうします","study"]],"いえで にほんごを べんきょうします。","I study Japanese at home."],
+["🎬","よく えいがを みますか。","Do you often watch movies?",[["よく","often"],["ときどき","sometimes"],["あまり","not very often (with a negative)"],["みます","watch"]],"はい、よく みます。","Yes, I watch them often."],
+["🎧","しゅうまつは よく なにを しますか。","What do you usually do on weekends?",[["しゅうまつ","weekend"],["おんがくを ききます","listen to music"],["ゲームを します","play games"],["かいものを します","go shopping"]],"よく ゲームを します。おんがくも ききます。","I often play games. I listen to music too."]]},
+{title:"Last weekend",sub:"せんしゅうの しゅうまつ",icon:"📅",color:"#b5487a",tint:"#fff4f8",questions:[
+["📅","せんしゅうの しゅうまつは なにを しましたか。","What did you do last weekend?",[["せんしゅう","last week"],["しました","did"],["みました","watched"],["べんきょうしました","studied"]],"えいがを みました。にほんごも べんきょうしました。","I watched a movie. I also studied Japanese."],
+["🚃","どこに いきましたか。","Where did you go?",[["いきました","went"],["レストラン","restaurant"],["こうえん","park"],["いえに いました","stayed at home"]],"ともだちと レストランに いきました。","I went to a restaurant with a friend."],
+["🍜","なにを たべましたか。","What did you eat?",[["たべました","ate"],["ラーメン","ramen"],["ピザ","pizza"],["カレー","curry"]],"ラーメンを たべました。","I ate ramen."],
+["🕒","なんじに うちに かえりましたか。","What time did you get home?",[["なんじ","what time"],["うち","home"],["かえりました","went home / returned"]],"よる ８じに かえりました。","I got home at 8 p.m."],
+["☀️","しゅうまつは どうでしたか。","How was your weekend?",[["たのしかったです","was fun"],["おもしろかったです","was interesting"],["いそがしかったです","was busy"],["ひまでした","had free time"]],"とても たのしかったです。","It was a lot of fun."]]},
+{title:"Your town",sub:"あなたの まち",icon:"🏙️",color:"#b5487a",tint:"#fff4f8",questions:[
+["🏘️","あなたの まちは どんな まちですか。","What kind of town or city do you live in?",[["おおきい","big"],["ちいさい","small"],["しずか","quiet"],["にぎやか","lively"]],"しずかな まちです。","It's a quiet town."],
+["🌦️","きょうの てんきは どうですか。","How is the weather today?",[["てんき","weather"],["あつい","hot"],["さむい","cold"],["いい","good"]],"きょうは とても さむいです。","It's very cold today."],
+["🍽️","あなたの まちの レストランは どうですか。","What are the restaurants in your town like?",[["おいしい","delicious"],["たかい","expensive"],["やすい","cheap"],["いい","good"]],"おいしいです。でも、すこし たかいです。","The food is delicious, but a little expensive."],
+["🏞️","あなたの まちは ゆうめいですか。","Is your town famous?",[["ゆうめい","famous"],["あまり","not very (with a negative)"],["とても","very"]],"いいえ、あまり ゆうめいじゃないです。","No, it isn't very famous."],
+["💗","あなたの まちが すきですか。","Do you like your town?",[["すき","like"],["だいすき","love"],["べんり","convenient"],["きれい","beautiful / clean"]],"はい、すきです。とても べんりです。","Yes, I do. It's very convenient."]]}
+];
+let g=0,q=0;
+const $=id=>document.getElementById(id);
+const reveals=[...document.querySelectorAll(".reveal")];
+function resetReveals(){reveals.forEach(b=>{b.setAttribute("aria-expanded","false");$(b.dataset.target).hidden=true})}
+reveals.forEach(b=>{b.setAttribute("aria-controls",b.dataset.target);b.addEventListener("click",()=>{const el=$(b.dataset.target);el.hidden=!el.hidden;b.setAttribute("aria-expanded",String(!el.hidden))})});
+const tabs=groups.map((group,i)=>{const b=document.createElement("button");b.type="button";b.className="topic";b.id="tab-"+i;b.setAttribute("role","tab");b.setAttribute("aria-controls","panel");const icon=document.createElement("span");icon.className="symbol";icon.textContent=group.icon;icon.setAttribute("aria-hidden","true");const label=document.createElement("span");label.append(group.title);const small=document.createElement("small");small.lang="ja";small.textContent=group.sub;label.append(small);b.append(icon,label);b.addEventListener("click",()=>{g=i;q=0;render()});$("topics").append(b);return b});
+function render(){
+ const group=groups[g], [icon,jp,en,words,a,ae]=group.questions[q];document.documentElement.style.setProperty("--accent",group.color);document.documentElement.style.setProperty("--tint",group.tint);
+ tabs.forEach((b,i)=>b.setAttribute("aria-selected",String(i===g)));$("panel").setAttribute("aria-labelledby","tab-"+g);
+ $("sectionName").textContent=group.title;$("count").textContent=(q+1)+" / "+group.questions.length;$("visual").textContent=icon;$("question").textContent=jp;$("english").textContent=en;$("answerJP").textContent=a;$("answerEN").textContent=ae;
+ $("wordList").replaceChildren(...words.map(([w,meaning])=>{const card=document.createElement("div");card.className="word";const j=document.createElement("strong");j.lang="ja";j.textContent=w;const e=document.createElement("span");e.textContent=meaning;card.append(j,e);return card}));
+ $("dots").replaceChildren(...group.questions.map((_,i)=>{const b=document.createElement("button");b.type="button";b.className="dot";b.textContent=i+1;b.setAttribute("aria-label","Question "+(i+1));b.setAttribute("aria-current",String(i===q));b.onclick=()=>{q=i;render()};return b}));
+ $("prev").disabled=(g===0&&q===0);$("next").disabled=(g===groups.length-1&&q===group.questions.length-1);$("next").textContent=q===group.questions.length-1&&g<groups.length-1?"Next topic →":"Next →";
+ resetReveals();
+}
+function move(delta){const n=q+delta;if(n>=0&&n<groups[g].questions.length){q=n}else if(delta===1&&g<groups.length-1){g++;q=0}else if(delta===-1&&g>0){g--;q=groups[g].questions.length-1}else{return}render()}
+$("prev").onclick=()=>move(-1);$("next").onclick=()=>move(1);
+document.addEventListener("keydown",e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.target.tagName==="BUTTON")return;if(e.key==="ArrowRight"){e.preventDefault();move(1)}else if(e.key==="ArrowLeft"){e.preventDefault();move(-1)}});
+render();
+</script>
+</body>
+</html>
