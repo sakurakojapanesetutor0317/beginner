@@ -11,18 +11,18 @@
 *{box-sizing:border-box}body{margin:0;background:#fff4f8;color:var(--ink);font-family:"Quicksand","Noto Sans JP","Noto Sans CJK JP",Arial,sans-serif;min-height:100vh;font-size:16px}button{font:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible{outline:3px solid #8354b7;outline-offset:3px}button:disabled{cursor:default;opacity:.4}
 header{background:#fff7fa;border-bottom:1px solid var(--border);padding:17px 28px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{color:var(--pink);font:700 26px "Baloo 2",sans-serif;letter-spacing:.01em;text-decoration:none}.brand span{color:#b5487a;font-size:24px;vertical-align:middle}.title{font-weight:750;color:var(--ink);font-size:19px;text-align:right}
 main{max-width:1100px;margin:0 auto;padding:22px 24px 36px}
-.topic-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-bottom:18px}.topic{min-width:0;background:#fff;border:1px solid var(--border);border-radius:15px;color:var(--ink);padding:13px 9px;display:flex;align-items:center;justify-content:center;gap:9px;font-weight:750;box-shadow:0 2px 8px #633b7210}.topic[aria-selected=true]{background:var(--tint);border:2px solid var(--accent);color:var(--pink);padding:12px 8px}.topic .symbol{font-size:24px}.topic small{display:block;color:var(--muted);font-size:12px;margin-top:2px;font-weight:500}
+.topic-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:11px;margin-bottom:18px}.topic{min-width:0;background:#fff;border:1px solid var(--border);border-radius:15px;color:var(--ink);padding:13px 9px;display:flex;align-items:center;justify-content:center;gap:9px;font-weight:750;box-shadow:0 2px 8px #633b7210}.topic[aria-selected=true]{background:var(--tint);border:2px solid var(--accent);color:var(--pink);padding:12px 8px}.topic .symbol{font-size:21px}.topic small{display:block;color:var(--muted);font-size:12px;margin-top:2px;font-weight:500}
 .panel{background:#fff;border:1px solid var(--border);border-radius:25px;box-shadow:0 10px 32px #75465b10;overflow:hidden}
 .panel-header{display:flex;justify-content:space-between;align-items:center;padding:15px 25px;background:linear-gradient(90deg,var(--tint),#fff);border-bottom:1px solid var(--border);gap:12px}.section-name{color:var(--pink);font-size:18px;font-weight:800}.count{font-variant-numeric:tabular-nums;color:var(--muted);font-size:15px;white-space:nowrap}
-.question{padding:28px 28px 22px;text-align:center;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}.visual{display:flex;align-items:center;justify-content:center;width:116px;height:95px;border-radius:24px;background:var(--tint);font-family:"Noto Color Emoji","Segoe UI Emoji","Apple Color Emoji",sans-serif;font-size:55px;line-height:1.2}
+.vocab-page{padding:22px 25px 26px}.vocab-guide{color:#0d5f61;font-size:18px;margin:0 0 20px;text-align:center;font-weight:700}.vocab-section{margin:0 0 19px}.vocab-section:last-child{margin-bottom:0}.vocab-section h2{font:700 23px 'Baloo 2',sans-serif;color:var(--pink);margin:0 0 9px}.vocab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.vocab-card{border:1px solid var(--border);background:#fff7fa;border-radius:14px;padding:12px 8px;display:flex;align-items:center;flex-direction:column;justify-content:center;text-align:center;min-width:0;gap:4px;min-height:90px}.vocab-icon{font-size:27px;line-height:1.2}.vocab-jp{font:700 clamp(17px,2vw,23px)/1.5 'Zen Maru Gothic',sans-serif;color:var(--ink);overflow-wrap:anywhere}.vocab-en{font-size:14px;color:#0d5f61;line-height:1.35}.question{padding:28px 28px 22px;text-align:center;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}.visual{display:flex;align-items:center;justify-content:center;width:116px;height:95px;border-radius:24px;background:var(--tint);font-family:"Noto Color Emoji","Segoe UI Emoji","Apple Color Emoji",sans-serif;font-size:55px;line-height:1.2}
 .japanese{font-family:"Zen Maru Gothic","Noto Sans JP",sans-serif;font-size:clamp(24px,3.7vw,42px);font-weight:700;line-height:1.65;overflow-wrap:break-word;margin:0;letter-spacing:.035em;word-break:normal}
 .english{font-size:22px;color:#0d5f61;line-height:1.4}.reveal-controls{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:0 20px 22px}
 .reveal{border:1px solid var(--border);background:#fff;color:var(--pink);padding:10px 17px;border-radius:12px;font-weight:700}.reveal[aria-expanded=true]{background:var(--tint);border-color:var(--accent)}
 .hints{margin:0 25px 20px;display:grid;gap:11px}.hintbox{background:#fff5f9;border:1px solid #ead2de;border-radius:15px;padding:15px 20px}.hint-label{font-size:13px;color:var(--purple);font-weight:800;margin-bottom:8px}.word-list{display:flex;gap:9px;flex-wrap:wrap}.word{border:1px solid #e6d9eb;background:white;border-radius:10px;padding:9px 12px;display:flex;gap:8px;align-items:baseline}.word strong{font-size:19px}.word span{color:#0d5f61;font-size:14px}.answer-jp{font-size:24px;line-height:1.55;font-weight:700}.answer-en{color:#0d5f61;margin-top:4px;line-height:1.45}
 [hidden]{display:none!important}
-.navigation{border-top:1px solid var(--border);padding:16px 25px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px}.navbtn{border:0;border-radius:12px;padding:12px 19px;background:var(--pink);color:#fff;font-weight:750;justify-self:end}.navbtn.prev{background:#fff;color:var(--pink);border:1px solid var(--border);justify-self:start}.dots{display:flex;gap:6px}.dot{width:30px;height:30px;border-radius:50%;border:1px solid var(--border);background:white;color:var(--muted);font-size:13px}.dot[aria-current=true]{background:var(--pink);border-color:var(--pink);color:#fff;font-weight:800}
+.navigation{border-top:1px solid var(--border);padding:16px 25px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px}.navbtn{border:0;border-radius:12px;padding:12px 19px;background:var(--pink);color:#fff;font-weight:750;justify-self:end}.navbtn.prev{background:#fff;color:var(--pink);border:1px solid var(--border);justify-self:start}.dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}.dot.vocab-dot{width:auto;padding:0 9px}.dot{width:30px;height:30px;border-radius:50%;border:1px solid var(--border);background:white;color:var(--muted);font-size:13px}.dot[aria-current=true]{background:var(--pink);border-color:var(--pink);color:#fff;font-weight:800}
 .footer{text-align:center;color:var(--muted);font-size:13px;margin-top:14px}
-@media(max-width:680px){header{padding:12px 15px}.brand{font-size:14px}.title{font-size:15px}main{padding:14px 12px 24px}.topic-tabs{grid-template-columns:repeat(2,1fr);gap:6px}.topic{padding:10px 5px;font-size:14px}.topic[aria-selected=true]{padding:9px 4px}.topic .symbol{font-size:21px}.panel-header{padding:12px 15px}.question{padding:21px 15px;min-height:215px}.visual{width:95px;height:80px;font-size:46px}.hints{margin:0 12px 15px}.hintbox{padding:12px}.navigation{padding:14px 12px;gap:7px}.navbtn{padding:10px;font-size:13px}.dot{width:25px;height:25px}.dots{gap:4px}.english{font-size:16px}.answer-jp{font-size:21px}}
+@media(max-width:680px){header{padding:12px 15px}.brand{font-size:14px}.title{font-size:15px}main{padding:14px 12px 24px}.topic-tabs{grid-template-columns:repeat(2,1fr);gap:6px}.vocab-page{padding:15px 12px 18px}.vocab-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.vocab-guide{font-size:16px}.vocab-card{padding:10px 6px}.vocab-en{font-size:13px}.topic{padding:10px 5px;font-size:14px}.topic[aria-selected=true]{padding:9px 4px}.topic .symbol{font-size:21px}.panel-header{padding:12px 15px}.question{padding:21px 15px;min-height:215px}.visual{width:95px;height:80px;font-size:46px}.hints{margin:0 12px 15px}.hintbox{padding:12px}.navigation{padding:14px 12px;gap:7px}.navbtn{padding:10px;font-size:13px}.dot{width:25px;height:25px}.dots{gap:4px}.english{font-size:16px}.answer-jp{font-size:21px}}
 @media print{body{background:white}.topic-tabs,.navigation,.reveal-controls,.footer{display:none}.panel{box-shadow:none}.question{min-height:0}.hints{display:block}.hintbox{margin:8px 0}main{padding:12px}}
 </style>
 </head>
@@ -32,57 +32,1051 @@ main{max-width:1100px;margin:0 auto;padding:22px 24px 36px}
 <nav class="topic-tabs" role="tablist" aria-label="Conversation topics" id="topics"></nav>
 <section class="panel" id="panel" role="tabpanel" aria-labelledby="tab-0">
 <div class="panel-header"><div class="section-name" id="sectionName"></div><div class="count" id="count" aria-live="polite"></div></div>
-<div class="question"><div class="visual" id="visual" aria-hidden="true"></div><h1 class="japanese" lang="ja" id="question" aria-live="polite"></h1><div class="english" id="english" hidden></div></div>
+<section id="vocabPage" class="vocab-page"><p class="vocab-guide">Learn these words first. Then use them to answer the questions.</p><div id="vocabSections"></div></section><div id="questionPage" hidden><div class="question"><div class="visual" id="visual" aria-hidden="true"></div><h1 class="japanese" lang="ja" id="question" aria-live="polite"></h1><div class="english" id="english" hidden></div></div>
 <div class="reveal-controls"><button type="button" class="reveal" data-target="english">English</button><button type="button" class="reveal" data-target="words">Words</button><button type="button" class="reveal" data-target="answer">Example answer</button></div>
 <div class="hints"><div id="words" class="hintbox" hidden><div class="hint-label">Vocabulary</div><div id="wordList" class="word-list"></div></div><div id="answer" class="hintbox" hidden><div class="hint-label">Example answer · Change it to make it true for you.</div><div id="answerJP" class="answer-jp" lang="ja"></div><div id="answerEN" class="answer-en"></div></div></div>
-<div class="navigation"><button type="button" id="prev" class="navbtn prev">← Previous</button><div id="dots" class="dots" aria-label="Select question"></div><button type="button" id="next" class="navbtn">Next →</button></div>
+</div><div class="navigation"><button type="button" id="prev" class="navbtn prev">← Previous</button><div id="dots" class="dots" aria-label="Select question"></div><button type="button" id="next" class="navbtn">Next →</button></div>
 </section>
 <div class="footer">Answer in Japanese. Ask your teacher the same question, too!</div>
 </main>
 <script>
 "use strict";
 const groups=[
-{title:"About you",sub:"じこしょうかい",icon:"💬",color:"#b5487a",tint:"#fff4f8",questions:[
-["📛","おなまえは なんですか。","What's your name?",[["なまえ","name"]],"わたしの なまえは さくらです。","My name is Sakura."],
-["🌍","どこの しゅっしんですか。","Where are you from?",[["しゅっしん","place of origin"],["イギリス","the UK"],["アメリカ","the USA"],["オーストラリア","Australia"]],"イギリスの しゅっしんです。","I'm from the UK."],
-["🏠","どこに すんでいますか。","Where do you live?",[["すんでいます","live"],["まち","town / city"],["ロンドン","London"]],"ロンドンに すんでいます。","I live in London."],
-["💼","おしごとは なんですか。","What do you do for work?",[["かいしゃいん","company employee"],["エンジニア","engineer"],["せんせい","teacher"],["がくせい","student"]],"エンジニアです。","I'm an engineer."],
-["🎮","しゅみは なんですか。","What are your hobbies?",[["しゅみ","hobby"],["ゲーム","video games"],["えいが","movies"],["りょこう","travel"]],"しゅみは ゲームです。","My hobby is playing video games."]]},
-{title:"Daily routine",sub:"まいにちの せいかつ",icon:"⏰",color:"#b5487a",tint:"#fff4f8",questions:[
-["⏰","まいにち なんじに おきますか。","What time do you get up every day?",[["まいにち","every day"],["なんじ","what time"],["おきます","get up"]],"まいにち ７じに おきます。","I get up at seven every day."],
-["🍳","あさごはんは なにを たべますか。","What do you eat for breakfast?",[["あさごはん","breakfast"],["パン","bread"],["たまご","egg"],["たべます","eat"]],"パンと たまごを たべます。","I eat bread and eggs."],
-["📚","どこで にほんごを べんきょうしますか。","Where do you study Japanese?",[["いえ","home"],["カフェ","café"],["としょかん","library"],["べんきょうします","study"]],"いえで にほんごを べんきょうします。","I study Japanese at home."],
-["🎬","よく えいがを みますか。","Do you often watch movies?",[["よく","often"],["ときどき","sometimes"],["あまり","not very often (with a negative)"],["みます","watch"]],"はい、よく みます。","Yes, I watch them often."],
-["🎧","しゅうまつは よく なにを しますか。","What do you usually do on weekends?",[["しゅうまつ","weekend"],["おんがくを ききます","listen to music"],["ゲームを します","play games"],["かいものを します","go shopping"]],"よく ゲームを します。おんがくも ききます。","I often play games. I listen to music too."]]},
-{title:"Last weekend",sub:"せんしゅうの しゅうまつ",icon:"📅",color:"#b5487a",tint:"#fff4f8",questions:[
-["📅","せんしゅうの しゅうまつは なにを しましたか。","What did you do last weekend?",[["せんしゅう","last week"],["しました","did"],["みました","watched"],["べんきょうしました","studied"]],"えいがを みました。にほんごも べんきょうしました。","I watched a movie. I also studied Japanese."],
-["🚃","どこに いきましたか。","Where did you go?",[["いきました","went"],["レストラン","restaurant"],["こうえん","park"],["いえに いました","stayed at home"]],"ともだちと レストランに いきました。","I went to a restaurant with a friend."],
-["🍜","なにを たべましたか。","What did you eat?",[["たべました","ate"],["ラーメン","ramen"],["ピザ","pizza"],["カレー","curry"]],"ラーメンを たべました。","I ate ramen."],
-["🕒","なんじに うちに かえりましたか。","What time did you get home?",[["なんじ","what time"],["うち","home"],["かえりました","went home / returned"]],"よる ８じに かえりました。","I got home at 8 p.m."],
-["☀️","しゅうまつは どうでしたか。","How was your weekend?",[["たのしかったです","was fun"],["おもしろかったです","was interesting"],["いそがしかったです","was busy"],["ひまでした","had free time"]],"とても たのしかったです。","It was a lot of fun."]]},
-{title:"Your town",sub:"あなたの まち",icon:"🏙️",color:"#b5487a",tint:"#fff4f8",questions:[
-["🏘️","あなたの まちは どんな まちですか。","What kind of town or city do you live in?",[["おおきい","big"],["ちいさい","small"],["しずか","quiet"],["にぎやか","lively"]],"しずかな まちです。","It's a quiet town."],
-["🌦️","きょうの てんきは どうですか。","How is the weather today?",[["てんき","weather"],["あつい","hot"],["さむい","cold"],["いい","good"]],"きょうは とても さむいです。","It's very cold today."],
-["🍽️","あなたの まちの レストランは どうですか。","What are the restaurants in your town like?",[["おいしい","delicious"],["たかい","expensive"],["やすい","cheap"],["いい","good"]],"おいしいです。でも、すこし たかいです。","The food is delicious, but a little expensive."],
-["🏞️","あなたの まちは ゆうめいですか。","Is your town famous?",[["ゆうめい","famous"],["あまり","not very (with a negative)"],["とても","very"]],"いいえ、あまり ゆうめいじゃないです。","No, it isn't very famous."],
-["💗","あなたの まちが すきですか。","Do you like your town?",[["すき","like"],["だいすき","love"],["べんり","convenient"],["きれい","beautiful / clean"]],"はい、すきです。とても べんりです。","Yes, I do. It's very convenient."]]}
+  {
+    "title": "Warm-up",
+    "sub": "あいさつ・てんき",
+    "icon": "☀️",
+    "color": "#b5487a",
+    "tint": "#fff4f8",
+    "questions": [
+      [
+        "💬",
+        "おげんきですか。",
+        "How are you?",
+        [
+          [
+            "げんきです",
+            "I'm well"
+          ],
+          [
+            "つかれています",
+            "I'm tired"
+          ]
+        ],
+        "はい、げんきです。",
+        "Yes, I'm well."
+      ],
+      [
+        "🌤️",
+        "きょうの てんきは どうですか。",
+        "How is the weather today?",
+        [
+          [
+            "はれ",
+            "sunny"
+          ],
+          [
+            "くもり",
+            "cloudy"
+          ],
+          [
+            "あめ",
+            "rainy"
+          ],
+          [
+            "ゆき",
+            "snowy"
+          ]
+        ],
+        "きょうは はれです。",
+        "It's sunny today."
+      ],
+      [
+        "🌡️",
+        "きょうは さむいですか。",
+        "Is it cold today?",
+        [
+          [
+            "さむい",
+            "cold"
+          ],
+          [
+            "あたたかい",
+            "warm"
+          ],
+          [
+            "あつい",
+            "hot"
+          ]
+        ],
+        "いいえ、あたたかいです。",
+        "No, it's warm."
+      ],
+      [
+        "📅",
+        "きょうは いそがしいですか。",
+        "Are you busy today?",
+        [
+          [
+            "いそがしいです",
+            "I'm busy"
+          ],
+          [
+            "ひまです",
+            "I'm free"
+          ]
+        ],
+        "はい、いそがしいです。",
+        "Yes, I'm busy."
+      ]
+    ],
+    "vocab": [
+      [
+        "Feelings and condition",
+        [
+          [
+            "げんきです",
+            "I'm well",
+            ""
+          ],
+          [
+            "つかれています",
+            "I'm tired",
+            ""
+          ],
+          [
+            "いそがしいです",
+            "I'm busy",
+            ""
+          ],
+          [
+            "ひまです",
+            "I'm free",
+            ""
+          ]
+        ]
+      ],
+      [
+        "Weather and temperature",
+        [
+          [
+            "きょう",
+            "today",
+            "📅"
+          ],
+          [
+            "てんき",
+            "weather",
+            "🌤️"
+          ],
+          [
+            "はれ",
+            "sunny",
+            "☀️"
+          ],
+          [
+            "くもり",
+            "cloudy",
+            "☁️"
+          ],
+          [
+            "あめ",
+            "rainy",
+            "🌧️"
+          ],
+          [
+            "ゆき",
+            "snowy",
+            "❄️"
+          ],
+          [
+            "さむい",
+            "cold",
+            "🧣"
+          ],
+          [
+            "あたたかい",
+            "warm",
+            "🌤️"
+          ],
+          [
+            "あつい",
+            "hot",
+            "🌡️"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "title": "About you",
+    "sub": "じこしょうかい",
+    "icon": "💬",
+    "color": "#b5487a",
+    "tint": "#fff4f8",
+    "questions": [
+      [
+        "📛",
+        "おなまえは なんですか。",
+        "What's your name?",
+        [
+          [
+            "なまえ",
+            "name"
+          ]
+        ],
+        "わたしの なまえは さくらです。",
+        "My name is Sakura."
+      ],
+      [
+        "🌍",
+        "どこの しゅっしんですか。",
+        "Where are you from?",
+        [
+          [
+            "しゅっしん",
+            "place of origin"
+          ],
+          [
+            "イギリス",
+            "the UK"
+          ],
+          [
+            "アメリカ",
+            "the USA"
+          ],
+          [
+            "オーストラリア",
+            "Australia"
+          ]
+        ],
+        "イギリスの しゅっしんです。",
+        "I'm from the UK."
+      ],
+      [
+        "💼",
+        "おしごとは なんですか。",
+        "What do you do for work?",
+        [
+          [
+            "かいしゃいん",
+            "company employee"
+          ],
+          [
+            "エンジニア",
+            "engineer"
+          ],
+          [
+            "せんせい",
+            "teacher"
+          ],
+          [
+            "がくせい",
+            "student"
+          ]
+        ],
+        "エンジニアです。",
+        "I'm an engineer."
+      ],
+      [
+        "🎮",
+        "しゅみは なんですか。",
+        "What are your hobbies?",
+        [
+          [
+            "しゅみ",
+            "hobby"
+          ],
+          [
+            "ゲーム",
+            "video games"
+          ],
+          [
+            "えいが",
+            "movies"
+          ],
+          [
+            "りょこう",
+            "travel"
+          ]
+        ],
+        "しゅみは ゲームです。",
+        "My hobby is playing video games."
+      ],
+      [
+        "🏠",
+        "どこに すんでいますか。",
+        "Where do you live?",
+        [
+          [
+            "すんでいます",
+            "live"
+          ],
+          [
+            "まち",
+            "town / city"
+          ],
+          [
+            "ロンドン",
+            "London"
+          ]
+        ],
+        "ロンドンに すんでいます。",
+        "I live in London."
+      ]
+    ],
+    "vocab": [
+      [
+        "Personal information",
+        [
+          [
+            "なまえ",
+            "name",
+            ""
+          ],
+          [
+            "しゅっしん",
+            "place of origin",
+            "🌍"
+          ],
+          [
+            "イギリス",
+            "the UK",
+            "🇬🇧"
+          ],
+          [
+            "アメリカ",
+            "the USA",
+            "🇺🇸"
+          ],
+          [
+            "オーストラリア",
+            "Australia",
+            "🇦🇺"
+          ],
+          [
+            "すんでいます",
+            "live",
+            ""
+          ],
+          [
+            "まち",
+            "town / city",
+            ""
+          ],
+          [
+            "ロンドン",
+            "London",
+            ""
+          ]
+        ]
+      ],
+      [
+        "Jobs and hobbies",
+        [
+          [
+            "かいしゃいん",
+            "company employee",
+            "💼"
+          ],
+          [
+            "エンジニア",
+            "engineer",
+            "💻"
+          ],
+          [
+            "せんせい",
+            "teacher",
+            "📚"
+          ],
+          [
+            "がくせい",
+            "student",
+            "🎓"
+          ],
+          [
+            "しゅみ",
+            "hobby",
+            ""
+          ],
+          [
+            "ゲーム",
+            "video games",
+            "🎮"
+          ],
+          [
+            "えいが",
+            "movies",
+            "🎬"
+          ],
+          [
+            "りょこう",
+            "travel",
+            "✈️"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "title": "Your town",
+    "sub": "あなたの まち",
+    "icon": "🏙️",
+    "color": "#b5487a",
+    "tint": "#fff4f8",
+    "questions": [
+      [
+        "🏘️",
+        "あなたの まちは どんな まちですか。",
+        "What kind of town or city do you live in?",
+        [
+          [
+            "おおきい",
+            "big"
+          ],
+          [
+            "ちいさい",
+            "small"
+          ],
+          [
+            "しずか",
+            "quiet"
+          ],
+          [
+            "にぎやか",
+            "lively"
+          ]
+        ],
+        "しずかな まちです。",
+        "It's a quiet town."
+      ],
+      [
+        "🏞️",
+        "まちに なにが ありますか。",
+        "What is there in your town?",
+        [
+          [
+            "こうえん",
+            "park"
+          ],
+          [
+            "レストラン",
+            "restaurant"
+          ],
+          [
+            "カフェ",
+            "café"
+          ],
+          [
+            "スーパー",
+            "supermarket"
+          ],
+          [
+            "えき",
+            "station"
+          ]
+        ],
+        "こうえんと カフェが あります。",
+        "There are parks and cafés."
+      ],
+      [
+        "☕",
+        "まちでは よく どこに いきますか。",
+        "Where do you often go in your town?",
+        [
+          [
+            "こうえん",
+            "park"
+          ],
+          [
+            "カフェ",
+            "café"
+          ],
+          [
+            "スーパー",
+            "supermarket"
+          ]
+        ],
+        "よく カフェに いきます。",
+        "I often go to cafés."
+      ],
+      [
+        "💗",
+        "あなたの まちが すきですか。",
+        "Do you like your town?",
+        [
+          [
+            "すき",
+            "like"
+          ],
+          [
+            "だいすき",
+            "love"
+          ],
+          [
+            "べんり",
+            "convenient"
+          ],
+          [
+            "きれい",
+            "beautiful / clean"
+          ]
+        ],
+        "はい、すきです。とても べんりです。",
+        "Yes, I do. It's very convenient."
+      ]
+    ],
+    "vocab": [
+      [
+        "Describe a town",
+        [
+          [
+            "おおきい",
+            "big",
+            ""
+          ],
+          [
+            "ちいさい",
+            "small",
+            ""
+          ],
+          [
+            "しずか",
+            "quiet",
+            ""
+          ],
+          [
+            "にぎやか",
+            "lively",
+            ""
+          ],
+          [
+            "すき",
+            "like",
+            ""
+          ],
+          [
+            "だいすき",
+            "love",
+            ""
+          ],
+          [
+            "べんり",
+            "convenient",
+            ""
+          ],
+          [
+            "きれい",
+            "beautiful / clean",
+            ""
+          ]
+        ]
+      ],
+      [
+        "Places in town",
+        [
+          [
+            "こうえん",
+            "park",
+            "🌳"
+          ],
+          [
+            "レストラン",
+            "restaurant",
+            "🍽️"
+          ],
+          [
+            "カフェ",
+            "café",
+            "☕"
+          ],
+          [
+            "スーパー",
+            "supermarket",
+            "🛒"
+          ],
+          [
+            "えき",
+            "station",
+            "🚉"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "title": "Daily routine",
+    "sub": "まいにちの せいかつ",
+    "icon": "⏰",
+    "color": "#b5487a",
+    "tint": "#fff4f8",
+    "questions": [
+      [
+        "⏰",
+        "まいにち なんじに おきますか。",
+        "What time do you get up every day?",
+        [
+          [
+            "まいにち",
+            "every day"
+          ],
+          [
+            "なんじ",
+            "what time"
+          ],
+          [
+            "おきます",
+            "get up"
+          ]
+        ],
+        "まいにち ７じに おきます。",
+        "I get up at seven every day."
+      ],
+      [
+        "🍳",
+        "あさごはんは なにを たべますか。",
+        "What do you eat for breakfast?",
+        [
+          [
+            "あさごはん",
+            "breakfast"
+          ],
+          [
+            "パン",
+            "bread"
+          ],
+          [
+            "たまご",
+            "egg"
+          ],
+          [
+            "たべます",
+            "eat"
+          ]
+        ],
+        "パンと たまごを たべます。",
+        "I eat bread and eggs."
+      ],
+      [
+        "☀️",
+        "ひるは なにを しますか。",
+        "What do you do during the day?",
+        [
+          [
+            "しごとを します",
+            "work"
+          ],
+          [
+            "がっこうに いきます",
+            "go to school"
+          ],
+          [
+            "にほんごを べんきょうします",
+            "study Japanese"
+          ]
+        ],
+        "しごとを します。",
+        "I work."
+      ],
+      [
+        "🌃",
+        "よるは よく なにを しますか。",
+        "What do you usually do in the evening?",
+        [
+          [
+            "にほんごを べんきょうします",
+            "study Japanese"
+          ],
+          [
+            "えいがを みます",
+            "watch movies"
+          ],
+          [
+            "ゲームを します",
+            "play games"
+          ],
+          [
+            "おんがくを ききます",
+            "listen to music"
+          ]
+        ],
+        "よく おんがくを ききます。",
+        "I often listen to music."
+      ],
+      [
+        "🌙",
+        "なんじに ねますか。",
+        "What time do you go to bed?",
+        [
+          [
+            "なんじ",
+            "what time"
+          ],
+          [
+            "ねます",
+            "go to bed"
+          ]
+        ],
+        "よる １１じに ねます。",
+        "I go to bed at 11 p.m."
+      ]
+    ],
+    "vocab": [
+      [
+        "Morning",
+        [
+          [
+            "まいにち",
+            "every day",
+            "📅"
+          ],
+          [
+            "あさ",
+            "morning",
+            "🌅"
+          ],
+          [
+            "まいにち",
+            "every day",
+            ""
+          ],
+          [
+            "なんじ",
+            "what time",
+            ""
+          ],
+          [
+            "おきます",
+            "get up",
+            "⏰"
+          ],
+          [
+            "あさごはん",
+            "breakfast",
+            ""
+          ],
+          [
+            "パン",
+            "bread",
+            "🍞"
+          ],
+          [
+            "たまご",
+            "egg",
+            "🥚"
+          ],
+          [
+            "たべます",
+            "eat",
+            ""
+          ]
+        ]
+      ],
+      [
+        "Daytime and evening",
+        [
+          [
+            "ひる",
+            "daytime",
+            "☀️"
+          ],
+          [
+            "よる",
+            "evening / night",
+            "🌙"
+          ],
+          [
+            "しごとを します",
+            "work",
+            "💼"
+          ],
+          [
+            "がっこうに いきます",
+            "go to school",
+            "🏫"
+          ],
+          [
+            "にほんごを べんきょうします",
+            "study Japanese",
+            "📚"
+          ],
+          [
+            "えいがを みます",
+            "watch movies",
+            "🎬"
+          ],
+          [
+            "ゲームを します",
+            "play games",
+            "🎮"
+          ],
+          [
+            "おんがくを ききます",
+            "listen to music",
+            "🎵"
+          ],
+          [
+            "なんじ",
+            "what time",
+            ""
+          ],
+          [
+            "ねます",
+            "go to bed",
+            "🌙"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "title": "Last weekend",
+    "sub": "せんしゅうの しゅうまつ",
+    "icon": "📅",
+    "color": "#b5487a",
+    "tint": "#fff4f8",
+    "questions": [
+      [
+        "📅",
+        "せんしゅうの しゅうまつは なにを しましたか。",
+        "What did you do last weekend?",
+        [
+          [
+            "せんしゅう",
+            "last week"
+          ],
+          [
+            "しました",
+            "did"
+          ],
+          [
+            "みました",
+            "watched"
+          ],
+          [
+            "べんきょうしました",
+            "studied"
+          ]
+        ],
+        "えいがを みました。にほんごも べんきょうしました。",
+        "I watched a movie. I also studied Japanese."
+      ],
+      [
+        "🚃",
+        "どこかに いきましたか。",
+        "Did you go anywhere?",
+        [
+          [
+            "こうえん",
+            "park"
+          ],
+          [
+            "レストラン",
+            "restaurant"
+          ],
+          [
+            "いきました",
+            "went"
+          ],
+          [
+            "いきませんでした",
+            "didn't go"
+          ]
+        ],
+        "はい、こうえんに いきました。",
+        "Yes, I went to a park."
+      ],
+      [
+        "💬",
+        "だれと すごしましたか。",
+        "Who did you spend the weekend with?",
+        [
+          [
+            "すごしました",
+            "spent time"
+          ],
+          [
+            "ともだちと",
+            "with a friend"
+          ],
+          [
+            "かぞくと",
+            "with family"
+          ],
+          [
+            "ひとりで",
+            "alone"
+          ]
+        ],
+        "ともだちと すごしました。",
+        "I spent it with a friend."
+      ],
+      [
+        "☀️",
+        "しゅうまつは どうでしたか。",
+        "How was your weekend?",
+        [
+          [
+            "たのしかったです",
+            "was fun"
+          ],
+          [
+            "おもしろかったです",
+            "was interesting"
+          ],
+          [
+            "いそがしかったです",
+            "was busy"
+          ],
+          [
+            "ひまでした",
+            "had free time"
+          ]
+        ],
+        "とても たのしかったです。",
+        "It was a lot of fun."
+      ]
+    ],
+    "vocab": [
+      [
+        "Past activities",
+        [
+          [
+            "せんしゅう",
+            "last week",
+            "📅"
+          ],
+          [
+            "しゅうまつ",
+            "weekend",
+            "🗓️"
+          ],
+          [
+            "せんしゅう",
+            "last week",
+            ""
+          ],
+          [
+            "しました",
+            "did",
+            ""
+          ],
+          [
+            "みました",
+            "watched",
+            ""
+          ],
+          [
+            "べんきょうしました",
+            "studied",
+            ""
+          ]
+        ]
+      ],
+      [
+        "People and places",
+        [
+          [
+            "こうえん",
+            "park",
+            "🌳"
+          ],
+          [
+            "レストラン",
+            "restaurant",
+            "🍽️"
+          ],
+          [
+            "いきました",
+            "went",
+            ""
+          ],
+          [
+            "いきませんでした",
+            "didn't go",
+            ""
+          ],
+          [
+            "すごしました",
+            "spent time",
+            ""
+          ],
+          [
+            "ともだちと",
+            "with a friend",
+            ""
+          ],
+          [
+            "かぞくと",
+            "with family",
+            ""
+          ],
+          [
+            "ひとりで",
+            "alone",
+            ""
+          ]
+        ]
+      ],
+      [
+        "How it was",
+        [
+          [
+            "たのしかったです",
+            "was fun",
+            ""
+          ],
+          [
+            "おもしろかったです",
+            "was interesting",
+            ""
+          ],
+          [
+            "いそがしかったです",
+            "was busy",
+            ""
+          ],
+          [
+            "ひまでした",
+            "had free time",
+            ""
+          ]
+        ]
+      ]
+    ]
+  }
 ];
-let g=0,q=0;
+let g=0,q=-1;
 const $=id=>document.getElementById(id);
 const reveals=[...document.querySelectorAll(".reveal")];
 function resetReveals(){reveals.forEach(b=>{b.setAttribute("aria-expanded","false");$(b.dataset.target).hidden=true})}
 reveals.forEach(b=>{b.setAttribute("aria-controls",b.dataset.target);b.addEventListener("click",()=>{const el=$(b.dataset.target);el.hidden=!el.hidden;b.setAttribute("aria-expanded",String(!el.hidden))})});
-const tabs=groups.map((group,i)=>{const b=document.createElement("button");b.type="button";b.className="topic";b.id="tab-"+i;b.setAttribute("role","tab");b.setAttribute("aria-controls","panel");const icon=document.createElement("span");icon.className="symbol";icon.textContent=group.icon;icon.setAttribute("aria-hidden","true");const label=document.createElement("span");label.append(group.title);const small=document.createElement("small");small.lang="ja";small.textContent=group.sub;label.append(small);b.append(icon,label);b.addEventListener("click",()=>{g=i;q=0;render()});$("topics").append(b);return b});
+const tabs=groups.map((group,i)=>{const b=document.createElement("button");b.type="button";b.className="topic";b.id="tab-"+i;b.setAttribute("role","tab");b.setAttribute("aria-controls","panel");const icon=document.createElement("span");icon.className="symbol";icon.textContent=group.icon;icon.setAttribute("aria-hidden","true");const label=document.createElement("span");label.append(group.title);const small=document.createElement("small");small.lang="ja";small.textContent=group.sub;label.append(small);b.append(icon,label);b.addEventListener("click",()=>{g=i;q=-1;render()});$("topics").append(b);return b});
 function render(){
- const group=groups[g], [icon,jp,en,words,a,ae]=group.questions[q];document.documentElement.style.setProperty("--accent",group.color);document.documentElement.style.setProperty("--tint",group.tint);
+ const group=groups[g],isVocab=q===-1;
+ document.documentElement.style.setProperty("--accent",group.color);document.documentElement.style.setProperty("--tint",group.tint);
  tabs.forEach((b,i)=>b.setAttribute("aria-selected",String(i===g)));$("panel").setAttribute("aria-labelledby","tab-"+g);
- $("sectionName").textContent=group.title;$("count").textContent=(q+1)+" / "+group.questions.length;$("visual").textContent=icon;$("question").textContent=jp;$("english").textContent=en;$("answerJP").textContent=a;$("answerEN").textContent=ae;
- $("wordList").replaceChildren(...words.map(([w,meaning])=>{const card=document.createElement("div");card.className="word";const j=document.createElement("strong");j.lang="ja";j.textContent=w;const e=document.createElement("span");e.textContent=meaning;card.append(j,e);return card}));
- $("dots").replaceChildren(...group.questions.map((_,i)=>{const b=document.createElement("button");b.type="button";b.className="dot";b.textContent=i+1;b.setAttribute("aria-label","Question "+(i+1));b.setAttribute("aria-current",String(i===q));b.onclick=()=>{q=i;render()};return b}));
- $("prev").disabled=(g===0&&q===0);$("next").disabled=(g===groups.length-1&&q===group.questions.length-1);$("next").textContent=q===group.questions.length-1&&g<groups.length-1?"Next topic →":"Next →";
+ $("sectionName").textContent=group.title+(isVocab?" · Vocabulary":" · Conversation");
+ $("count").textContent=isVocab?"Vocabulary":(q+1)+" / "+group.questions.length;
+ $("vocabPage").hidden=!isVocab;$("questionPage").hidden=isVocab;
+ if(isVocab){
+  $("vocabSections").replaceChildren(...group.vocab.map(([title,words])=>{
+    const section=document.createElement("div");section.className="vocab-section";const h=document.createElement("h2");h.textContent=title;const grid=document.createElement("div");grid.className="vocab-grid";
+    words.forEach(([jp,en,icon])=>{const card=document.createElement("div");card.className="vocab-card";if(icon){const v=document.createElement("span");v.className="vocab-icon";v.textContent=icon;v.setAttribute("aria-hidden","true");card.append(v)}const j=document.createElement("span");j.className="vocab-jp";j.lang="ja";j.textContent=jp;const e=document.createElement("span");e.className="vocab-en";e.textContent=en;card.append(j,e);grid.append(card)});
+    section.append(h,grid);return section;
+  }));
+ }else{
+  const [icon,jp,en,words,a,ae]=group.questions[q];
+  $("visual").textContent=icon;$("question").textContent=jp;$("english").textContent=en;$("answerJP").textContent=a;$("answerEN").textContent=ae;
+  $("wordList").replaceChildren(...words.map(([w,meaning])=>{const card=document.createElement("div");card.className="word";const j=document.createElement("strong");j.lang="ja";j.textContent=w;const e=document.createElement("span");e.textContent=meaning;card.append(j,e);return card}));
+ }
+ $("dots").replaceChildren(...[-1,...group.questions.map((_,i)=>i)].map(i=>{const b=document.createElement("button");b.type="button";b.className=i===-1?"dot vocab-dot":"dot";b.textContent=i===-1?"Words":i+1;b.setAttribute("aria-label",i===-1?"Vocabulary":"Question "+(i+1));b.setAttribute("aria-current",String(i===q));b.onclick=()=>{q=i;render()};return b}));
+ $("prev").disabled=(g===0&&q===-1);$("prev").textContent=q===0?"← Vocabulary":"← Previous";
+ $("next").disabled=(g===groups.length-1&&q===group.questions.length-1);
+ $("next").textContent=isVocab?"Start conversation →":q===group.questions.length-1&&g<groups.length-1?"Next topic →":"Next →";
  resetReveals();
 }
-function move(delta){const n=q+delta;if(n>=0&&n<groups[g].questions.length){q=n}else if(delta===1&&g<groups.length-1){g++;q=0}else if(delta===-1&&g>0){g--;q=groups[g].questions.length-1}else{return}render()}
+function move(delta){const n=q+delta;if(n>=-1&&n<groups[g].questions.length){q=n}else if(delta===1&&g<groups.length-1){g++;q=-1}else if(delta===-1&&g>0){g--;q=groups[g].questions.length-1}else{return}render()}
 $("prev").onclick=()=>move(-1);$("next").onclick=()=>move(1);
 document.addEventListener("keydown",e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.target.tagName==="BUTTON")return;if(e.key==="ArrowRight"){e.preventDefault();move(1)}else if(e.key==="ArrowLeft"){e.preventDefault();move(-1)}});
 render();
